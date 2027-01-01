@@ -1,11 +1,28 @@
 # Verification Harness
 
-Can an AI assistant improve eight regression tests when a conventional test generator gets the same opportunity to edit them?
+Can an AI assistant improve eight regression tests when a conventional generator gets the same opportunity to edit them?
 
-This open-source research harness separates case selection, expected results, review and maintenance. It measures each historical defect once, regardless of how many test cases expose it. The interface accepts test data from a person, a script or any model.
+[Protocol](docs/protocol.md) · [Sampling](docs/sampling.md) · [Eligibility decisions](docs/amendment-01.md) · [Methods](docs/methods.md)
 
-**Study 03 · design locked, recruitment of software cases next.** Read the [prospective protocol](docs/protocol.md). Follow the commit history for the case and method locks, sealed author submissions, executable benchmark, measured results and human trial kit. There are no trial results in this first revision.
+**Study 03 is running.** The public record now commits to all 18 historical cases, 3,054 allowed inputs, independent rules, conventional controls, author prompts and the review procedure. The [method lock](locks/methods.json) contains their hashes. Cases and answers stay private until the submissions are sealed. Commands that depend on the empirical data will be usable after disclosure.
 
-This is an autonomous machine comparison. Human effort remains an open question. The kit will let independent teams time an anonymous trial on fresh material.
+## Try it now
 
-The original harness and documentation are available under the [MIT license](LICENSE). Historical projects retain their own licenses.
+Use a POSIX shell and Python 3.12 or later from the project root. No package installation, model or network access is needed for the synthetic example.
+
+```sh
+python3 -m verify demo
+python3 -m verify demo --output-prompt
+python3 -m unittest discover
+```
+
+The example shows the difference between selecting a revealing input, predicting the correct result and delivering eight usable checks. Run a small [Python](examples/keep.py) or [Node](examples/keep.cjs) adapter that keeps the starter unchanged.
+
+```sh
+python3 -m verify demo --adapter "$(command -v python3)" -I -S "$PWD/examples/keep.py"
+python3 -m verify demo --adapter "$(command -v node)" "$PWD/examples/keep.cjs"
+```
+
+The interface reads a prompt on standard input and returns a JSON object keyed by task. It works with people, scripts and models. Run only trusted adapters. The fresh process and reduced environment do not isolate the filesystem. The [methods](docs/methods.md) specify validation and budgets.
+
+This autonomous study measures machine time. A separate kit will support anonymous, timed human replication. The original software and documentation use the [MIT license](LICENSE). Historical projects retain their licenses.
