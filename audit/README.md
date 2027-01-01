@@ -45,3 +45,25 @@ python3 -I -B audit/rerun.py
 ```
 
 The wrapper stages only `design.py`, `recount.py`, `compare.py` and `optimizer.py`. It accepts `--output NEW_DIRECTORY` to retain the fresh evidence. Use the wrapper to keep temporary files separate. The receipt checks apply to this released panel. Other response formats may need separate handling.
+
+## Independent review and maintenance recount
+
+A fresh context received the job specification, frozen source, independent suite table and synthetic examples. It reconstructed the schedule before seeing any machine replies, downstream results or summaries. The first implementation was sealed locally at 15:56:49 UTC with SHA-256 `1198e9b632aa91a27a776975aa429253a585b72c86a18c2398d2d4efeb840b08`. The public version adds style changes and enforces the closed panel's eight correct rows on every ordinary suite. Its input hashes match that first pass. Both versions derive the following for this panel.
+
+| Input | Value |
+|---|---|
+| Reconstructed rows | `651eeb2fa0da3d63c896196cdac4901fda1a2c64a9d4be35fda670262ce3b43a` |
+| Ordered 540 job tokens and request digests | `3ca257a0c6a22a90afd670903a2d42a425826c84c6ffb3fe4e4c9cba8e77b2ef` |
+
+To reproduce the input-only check, choose a new output folder. No job receipts are opened.
+
+```sh
+python3 -I -B audit/rerun.py --output .local/author-audit
+python3 -I -B audit/jobs.py --rows .local/author-audit/row-reconstruction.json --check-inputs
+```
+
+Once the final manifest is available, pass `--jobs --anchor "$ANCHOR"` to `audit/rerun.py`, using the published SHA-256 of `locks/evidence.json` from a trusted copy. Use a **different** fresh output folder. The wrapper verifies receipt bytes, replay hashes, the submission manifest and the published job ledger against that anchor. It hashes the independent report before opening the publisher's grades. It then compares all 540 ordered results field by field, including exact measured durations. Run the main `verify check` separately for complete manifest membership and the independent reference rules.
+
+The standalone [job auditor](jobs.py) never imports the study harness. It separately reconstructs masked requests, faulty controls, response grades, exact slot identities, errors and timing totals. Its JSON includes the row numbers behind each count. It assumes the archived outputs as truth. A and D reuse their designated jobs. To count physical calls once, use the ordinary group and add the separate faulty starters only for review. Durations add machine time across calls. No-op is untimed.
+
+A code reviewer identified concerns before we opened the results. The supplemental summary now counts missing timing and model statistics separately from measured zeros and only accepts the registered project root. The closed-panel auditor rejects incomplete or wrong ordinary inputs. The independent wrapper also checks reply bytes against the external manifest so a different raw answer cannot pass on scores alone. Lower-level functions retain support for synthetic malformed, missing and partially correct suites.
