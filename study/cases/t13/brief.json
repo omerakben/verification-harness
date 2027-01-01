@@ -1,0 +1,42 @@
+{
+  "fields": [
+    {
+      "name": "ochre",
+      "values": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ]
+    },
+    {
+      "name": "teal",
+      "values": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ]
+    },
+    {
+      "name": "plum",
+      "values": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ]
+    },
+    {
+      "name": "lookup",
+      "values": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ]
+    }
+  ],
+  "rule": "Each of ochre, teal and plum names a color and has a drawer as its value. Select the colors whose drawer equals lookup. Return their lowercase names in the order ochre, teal, plum, joined by commas without spaces. Return the lowercase word none for an empty selection.",
+  "title": "Colors in a drawer"
+}

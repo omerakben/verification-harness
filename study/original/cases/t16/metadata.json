@@ -1,0 +1,31 @@
+{
+  "repo": "d3/d3-format",
+  "project": "d3-format",
+  "fix": "17585db96d3196171d4e26a1f4ea3c648592ad20",
+  "parent": "a13ebb9b357cbbd794584df1b6cae6122bf68966",
+  "before": {
+    "url": "https://codeload.github.com/d3/d3-format/tar.gz/a13ebb9b357cbbd794584df1b6cae6122bf68966",
+    "sha256": "3105a7a48d4a82293cbc1ae8833076c14676f643522b78609d947285f42bf656",
+    "root": "d3-format-a13ebb9b357cbbd794584df1b6cae6122bf68966",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/d3/d3-format/tar.gz/17585db96d3196171d4e26a1f4ea3c648592ad20",
+    "sha256": "504689a7e94ee5a3e84029b2691db27f730fd4bea4518d730f827b28c78b754f",
+    "root": "d3-format-17585db96d3196171d4e26a1f4ea3c648592ad20",
+    "license": "LICENSE"
+  },
+  "license": "ISC",
+  "impact": "standard",
+  "reason": "The printed counter has the wrong width or padding position. Its underlying count stays unchanged.",
+  "witness": [
+    "15625",
+    "0",
+    "5",
+    "right"
+  ],
+  "wrong": "___16k",
+  "right": "__16k",
+  "changed": 56,
+  "size": 384
+}

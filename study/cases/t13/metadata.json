@@ -1,0 +1,31 @@
+{
+  "repo": "npm/ini",
+  "project": "ini",
+  "fix": "858cc82dff7eac9ff9a56181132d66d0e09a803c",
+  "parent": "1eaf0fb982e6c905342e7fac3cb43574231a22f5",
+  "before": {
+    "url": "https://codeload.github.com/npm/ini/tar.gz/1eaf0fb982e6c905342e7fac3cb43574231a22f5",
+    "sha256": "cefe40424624709ba5e9743e0746f78d5720f458f1c9d4e64709191aee30dabb",
+    "root": "ini-1eaf0fb982e6c905342e7fac3cb43574231a22f5",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/npm/ini/tar.gz/858cc82dff7eac9ff9a56181132d66d0e09a803c",
+    "sha256": "ce0aebe2567138ddbb5f928c6c98ab5c981c17385bfae33994bd36c9ff3e9b8d",
+    "root": "ini-858cc82dff7eac9ff9a56181132d66d0e09a803c",
+    "license": "LICENSE"
+  },
+  "license": "ISC",
+  "impact": "high",
+  "reason": "The inventory silently omits swatches from the requested drawer when several colors are filed there.",
+  "witness": [
+    "east",
+    "north",
+    "east",
+    "east"
+  ],
+  "wrong": "ochre",
+  "right": "ochre,plum",
+  "changed": 40,
+  "size": 256
+}

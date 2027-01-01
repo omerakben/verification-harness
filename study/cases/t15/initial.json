@@ -1,0 +1,9 @@
+{
+  "title": "Preview labels",
+  "rule": "A preview label consists of a prefix and a stamp. The current stamp is the lane followed directly by the decimal counter. If the requested lane is the current one, its new stamp is the lane followed directly by the counter plus one. For a different lane the new stamp is its name followed by .1. Compare stamps as text, one character at a time. A period sorts before digits 0 through 9, then letters a through z. A shorter prefix sorts first. If the new stamp sorts after the current one use prefix 2.5.7- and otherwise use 2.5.8-. Return the chosen prefix followed by the new stamp, with no spaces.",
+  "fields": [
+    {"name": "lane", "values": ["aqua", "coral", "lime", "rose"]},
+    {"name": "counter", "values": ["1", "7", "9", "12", "48", "99"]},
+    {"name": "requested", "values": ["aqua", "coral", "lime", "rose"]}
+  ]
+}

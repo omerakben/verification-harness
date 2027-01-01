@@ -1,0 +1,30 @@
+{
+  "repo": "angus-c/just",
+  "project": "just-is-empty",
+  "fix": "06e0e7d5a0edf37bf6fa2d3d77c7849a5b880803",
+  "parent": "ccba923431739f6fadd16ac0cd9fe77172c819e8",
+  "before": {
+    "url": "https://codeload.github.com/angus-c/just/tar.gz/ccba923431739f6fadd16ac0cd9fe77172c819e8",
+    "sha256": "4b4354fcda4083360f20f9a37d47ffe2b415633a6e383f52916d5d2d37ae1b5a",
+    "root": "just-ccba923431739f6fadd16ac0cd9fe77172c819e8",
+    "license": "packages/object-is-empty/LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/angus-c/just/tar.gz/06e0e7d5a0edf37bf6fa2d3d77c7849a5b880803",
+    "sha256": "13991c7915ae7f54860a513086060aec237411fd6fdeb4ab6d9ce21a162f1ce1",
+    "root": "just-06e0e7d5a0edf37bf6fa2d3d77c7849a5b880803",
+    "license": "packages/object-is-empty/LICENSE"
+  },
+  "license": "MIT",
+  "impact": "high",
+  "reason": "The availability decision can say the room is open while an active staff hold remains.",
+  "witness": [
+    "AS",
+    "A",
+    "A"
+  ],
+  "wrong": "open",
+  "right": "reserved",
+  "changed": 15,
+  "size": 96
+}

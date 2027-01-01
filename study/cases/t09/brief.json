@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "label",
+      "values": [
+        "AIR",
+        "PLAY",
+        "PAUSE",
+        "STEREO",
+        "MONITOR"
+      ]
+    },
+    {
+      "name": "width",
+      "values": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "name": "fill",
+      "values": [
+        "-",
+        "+",
+        "~",
+        "."
+      ]
+    }
+  ],
+  "rule": "Each character occupies one cell. Keep label intact. If label is at least width cells long, return label alone. Otherwise use copies of fill to bring the total length to width, dividing the added cells equally between the left and right of label. Any single cell left over goes on the left for odd width and on the right for even width. Return the resulting text alone.",
+  "title": "Centered display text"
+}

@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "keep",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "name": "cut",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "name": "extra",
+      "values": [
+        "none",
+        "K",
+        "L",
+        "M",
+        "N"
+      ]
+    }
+  ],
+  "rule": "Start with the cards ABCDEFGHIJ in that order. Retain a prefix of length keep and remove the next cut cards. Between that prefix and the remaining cards, insert the single letter in extra or insert nothing for \"none\". Preserve the order of all retained cards. Return the resulting uppercase letters with no separators.",
+  "title": "Exhibit card order"
+}

@@ -1,0 +1,30 @@
+{
+  "repo": "jmespath/jmespath.py",
+  "project": "JMESPath for Python",
+  "fix": "a89505ba7e9aa275e281ac3909d88a4b5c584d5c",
+  "parent": "7d86c36718c2674b5e116c85e1b9e72eb4d23fa5",
+  "before": {
+    "url": "https://codeload.github.com/jmespath/jmespath.py/tar.gz/7d86c36718c2674b5e116c85e1b9e72eb4d23fa5",
+    "sha256": "324c5328d0cfa94d3ccc3e99307a3b2dccdf8ce12fbbed6e204791b6d387b0e5",
+    "root": "jmespath.py-7d86c36718c2674b5e116c85e1b9e72eb4d23fa5",
+    "license": "LICENSE.txt"
+  },
+  "after": {
+    "url": "https://codeload.github.com/jmespath/jmespath.py/tar.gz/a89505ba7e9aa275e281ac3909d88a4b5c584d5c",
+    "sha256": "e100e88cfcafeab4acb04073439a6135610f210b3b42573401b0abda46958893",
+    "root": "jmespath.py-a89505ba7e9aa275e281ac3909d88a4b5c584d5c",
+    "license": "LICENSE.txt"
+  },
+  "license": "MIT",
+  "impact": "high",
+  "reason": "The count silently excludes a qualifying numeric reading from the studio report.",
+  "witness": [
+    "3",
+    "e1",
+    "23"
+  ],
+  "wrong": "1",
+  "right": "2",
+  "changed": 22,
+  "size": 120
+}

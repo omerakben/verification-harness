@@ -1,0 +1,30 @@
+{
+  "repo": "astanin/python-tabulate",
+  "project": "tabulate",
+  "fix": "ae4624ca7f8775f86ddae30f3aaea742e993b4f8",
+  "parent": "8487d546de4feefba0c5a211ecb8b8647c029c8e",
+  "before": {
+    "url": "https://codeload.github.com/astanin/python-tabulate/tar.gz/8487d546de4feefba0c5a211ecb8b8647c029c8e",
+    "sha256": "654a1d9ed977a4c412dbd27e5232624a06b6aa504573accece6d16972616237a",
+    "root": "python-tabulate-8487d546de4feefba0c5a211ecb8b8647c029c8e",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/astanin/python-tabulate/tar.gz/ae4624ca7f8775f86ddae30f3aaea742e993b4f8",
+    "sha256": "1df53f0f47390e4b966f5e9069983361829bfe994760f36fee5b3bc3669a0f11",
+    "root": "python-tabulate-ae4624ca7f8775f86ddae30f3aaea742e993b4f8",
+    "license": "LICENSE"
+  },
+  "license": "MIT",
+  "impact": "high",
+  "reason": "The route card silently omits one or more directions from the longer second route.",
+  "witness": [
+    "NE",
+    "WSE",
+    "/"
+  ],
+  "wrong": "/P\nN/E\nW/S",
+  "right": "/P\nN/E/.\nW/S/E",
+  "changed": 20,
+  "size": 120
+}

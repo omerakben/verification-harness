@@ -1,0 +1,9 @@
+{
+  "title": "Cache occupancy",
+  "rule": "A cache has the given number of equal blocks. Each holds the listed capacity in KiB. The unused field gives the total number of free bytes across the entire cache. Find the occupied memory and round it to the nearest whole KiB, with ties upward. Use the largest unit, KiB or MiB, that expresses the rounded amount as a whole number. One KiB is 1024 bytes and one MiB is 1024 KiB. Return the integer in decimal without leading zeros, one space and the unit.",
+  "fields": [
+    {"name": "blocks", "values": ["1", "2", "3", "4"]},
+    {"name": "capacity", "values": ["128", "160", "192", "224", "256"]},
+    {"name": "unused", "values": ["0", "128", "256", "512", "768"]}
+  ]
+}

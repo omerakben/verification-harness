@@ -1,0 +1,9 @@
+{
+  "title": "Studio light readings",
+  "rule": "A light meter records three values. The first is 8 and the last is 48. The middle value is the chosen base followed by the scale in scientific notation. A scale of e-1 divides the base by ten, e0 keeps it unchanged, e1 multiplies it by ten and e2 multiplies it by one hundred. Count how many of the three readings are at least the chosen minimum. Count equal readings separately. Return the count as a single decimal digit.",
+  "fields": [
+    {"name": "base", "values": ["1.5", "2.5", "3", "5.0", "8.5", "20"]},
+    {"name": "scale", "values": ["e-1", "e0", "e1", "e2"]},
+    {"name": "minimum", "values": ["2", "8", "23", "50", "120"]}
+  ]
+}

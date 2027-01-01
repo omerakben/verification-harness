@@ -1,0 +1,9 @@
+{
+  "title": "Route card",
+  "rule": "Print three lines in order, the heading, the first route and the second route. Each route letter is a cell. Complete both routes to the length of the longer one by adding a dot (.) in each vacant cell at the right. The heading has as many cells as the original first route. Its last cell is P and all preceding cells are empty. Join cells on each line using the selected separator, including between empty cells. Use a single newline between lines, no spaces and no final newline.",
+  "fields": [
+    {"name": "first", "values": ["N", "NE", "SW", "NSE", "WSW", "ENE"]},
+    {"name": "second", "values": ["E", "W", "NW", "ES", "WSE"]},
+    {"name": "separator", "values": ["|", "/", "+", ","]}
+  ]
+}

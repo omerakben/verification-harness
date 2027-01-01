@@ -1,0 +1,30 @@
+{
+  "repo": "plurals/pluralize",
+  "project": "pluralize",
+  "fix": "c46c6af6998a11c92212feea004f67cb2e76124c",
+  "parent": "e2ed8d18e16e606820023d74c2c524161780dcd9",
+  "before": {
+    "url": "https://codeload.github.com/plurals/pluralize/tar.gz/e2ed8d18e16e606820023d74c2c524161780dcd9",
+    "sha256": "517a5186f41e4966afb8f959f7aa6f9117be31fdb4008cd8d96795d40c6445cb",
+    "root": "pluralize-e2ed8d18e16e606820023d74c2c524161780dcd9",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/plurals/pluralize/tar.gz/c46c6af6998a11c92212feea004f67cb2e76124c",
+    "sha256": "1933301f6d3fa6e0df444333fbfe25929da715a46dba42696776256791913aca",
+    "root": "pluralize-c46c6af6998a11c92212feea004f67cb2e76124c",
+    "license": "LICENSE"
+  },
+  "license": "MIT",
+  "impact": "standard",
+  "reason": "The printed catalogue label contains the wrong singular noun. Its quantity and the underlying inventory stay the same.",
+  "witness": [
+    "databases",
+    "1",
+    "plain"
+  ],
+  "wrong": "databasis",
+  "right": "database",
+  "changed": 4,
+  "size": 80
+}

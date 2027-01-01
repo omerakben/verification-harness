@@ -1,0 +1,370 @@
+{
+  "claude-draft-1": {
+    "elapsed_ns": 30008708500,
+    "end": "2027-01-01T15:34:04.467734+00:00",
+    "reply": "268f23131856c4f9bfbb407f7409e3fbbfb370c57f6327691de9a6bcd59b7830",
+    "request": "0419b880732515da4142b0b1e02e67e8055b920a86f6bd6fa75d979def448f36",
+    "start": "2027-01-01T15:33:34.459064+00:00",
+    "status": "returned"
+  },
+  "claude-draft-2": {
+    "elapsed_ns": 28937588583,
+    "end": "2027-01-01T15:34:51.061368+00:00",
+    "reply": "da1d3b57e4695a819754758eece912994ea8109d0a8dca8277414fe16e852c03",
+    "request": "0358c864d86494573f97b34ca5118c97621d9482929f4ef45dd413ec95226c38",
+    "start": "2027-01-01T15:34:22.123815+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t01": {
+    "elapsed_ns": 11220655333,
+    "end": "2027-01-01T15:26:20.299516+00:00",
+    "reply": "3872dea8729a6f48d6809642fdc36ebce8caf0d65fb685e9b792589f97890f88",
+    "request": "5daac6a34a33b68f7993f86645e5b0e33a2ad7b66412fe8b1313be2626716afa",
+    "start": "2027-01-01T15:26:09.078863+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t02": {
+    "elapsed_ns": 8340682333,
+    "end": "2027-01-01T15:22:55.704971+00:00",
+    "reply": "0f7b8bd26f723cf9efe4c8ae60eeb66b19eb54bdaa9ba709c2c25b6fdc29522d",
+    "request": "c502f9b2172eb0ffea6326321b64241c33cfeed301c0d221c474c3c77d1d54c5",
+    "start": "2027-01-01T15:22:47.364160+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t03": {
+    "elapsed_ns": 8755279167,
+    "end": "2027-01-01T15:29:53.625775+00:00",
+    "reply": "5c164a7358726be15259dc841e115515458bce488c7bf79daad24c941ff0b2ea",
+    "request": "a6b88225d5ce18bcff72e62e5c200ba9ef042f2594f1f3c8662b4084b9e42f88",
+    "start": "2027-01-01T15:29:44.870493+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t04": {
+    "elapsed_ns": 5822647958,
+    "end": "2027-01-01T15:23:44.136577+00:00",
+    "reply": "f5df99aed7f45fc70a1aeb76599dc80518eb460bfd32da61e0f36e048c85d243",
+    "request": "0e9a77a091dbda395c147ea845efab054add636b9643e384c0d53105b368bc7f",
+    "start": "2027-01-01T15:23:38.313927+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t05": {
+    "elapsed_ns": 9346869292,
+    "end": "2027-01-01T15:28:27.248818+00:00",
+    "reply": "9f59f2035d9c8db26b1b80e75370a588648fca80d9cbf6eb4e29e4c1bc73eb8c",
+    "request": "a0121ddebd5d102866d2fe54e9e490120edc0b1e3c077bb13df699dfc2329ce8",
+    "start": "2027-01-01T15:28:17.901948+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t06": {
+    "elapsed_ns": 9264331791,
+    "end": "2027-01-01T15:21:54.996634+00:00",
+    "reply": "777c3fa1854a94f41cca6c7b6d130079b91dd4597412b1b6a260280c5e151291",
+    "request": "a8489a06a52a3a529a34b78b64fd53fde7f1d6ecc2ebf44a80c5812efaab88e2",
+    "start": "2027-01-01T15:21:45.732290+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t07": {
+    "elapsed_ns": 9567819834,
+    "end": "2027-01-01T15:32:04.990532+00:00",
+    "reply": "f535d73940e23497a577dd1ebfa147198908509d14b2796a92912be21142fed1",
+    "request": "0a2d4142a407428f8d4ce36b797c471de853c17831d4e7cd4a13a8b796781991",
+    "start": "2027-01-01T15:31:55.422717+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t08": {
+    "elapsed_ns": 9535960333,
+    "end": "2027-01-01T15:24:55.692332+00:00",
+    "reply": "5aa4f07c0ac1cae0683a660842594f451d79aa959f6eb3bbd87a8caaadbc5429",
+    "request": "c70320761efa79cd0828df0a209573d7a0162987e1d8d9efb6ad34ba2dc06659",
+    "start": "2027-01-01T15:24:46.156371+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t09": {
+    "elapsed_ns": 7527356917,
+    "end": "2027-01-01T15:23:59.895661+00:00",
+    "reply": "5bbdcd8d428841267a76853ccce3b4b34fbc0e2b12384f7811062083a4b0b8a5",
+    "request": "e76f98f0ceeba24f67969e9a1312633b798f2115f90f596bc9112dbf065fe750",
+    "start": "2027-01-01T15:23:52.368294+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t10": {
+    "elapsed_ns": 10502827458,
+    "end": "2027-01-01T15:32:24.711945+00:00",
+    "reply": "e2bb42d5fdbce0fd0d55cc3d369a20bcd82b35a3ee30625bf463537d007caca2",
+    "request": "37b3a2d2dd85482e296093c587ae51cd09ac87da8c2815f2e0df096a2bd9ab31",
+    "start": "2027-01-01T15:32:14.209117+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t11": {
+    "elapsed_ns": 6176812125,
+    "end": "2027-01-01T15:22:39.438612+00:00",
+    "reply": "a3725bd0038bc00142e624aaa76da1bf6131b5fd1b51fc0826a771ef4265116d",
+    "request": "50a2900dd073717bee8dba51df3f02b5809c5bc78b58f5b393e4a57ff1b12cd6",
+    "start": "2027-01-01T15:22:33.261552+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t12": {
+    "elapsed_ns": 5718305167,
+    "end": "2027-01-01T15:31:05.197442+00:00",
+    "reply": "f80c0f7e3e07c18d8ffb68257f69f141dced4a90cf570ebe69e068fb312c52b5",
+    "request": "362f188d72a10912884678538d3852b00224c595a958544fb93c339923c74b2d",
+    "start": "2027-01-01T15:30:59.479130+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t13": {
+    "elapsed_ns": 6087869166,
+    "end": "2027-01-01T15:29:32.234118+00:00",
+    "reply": "ca48628e026c71bb2cb5ce9b2de138bb674fe4baee91db9d1e04f8421e8b080f",
+    "request": "516189977551e352cdff18b188ab88bf7ff8261035cdb45c95fcff6f2d0e7b42",
+    "start": "2027-01-01T15:29:26.146242+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t14": {
+    "elapsed_ns": 8781557750,
+    "end": "2027-01-01T15:28:45.469939+00:00",
+    "reply": "773938827760049618f52797e9df2eb96eba5fc1b3812dc40dea3051f5863746",
+    "request": "0246bffe8b4c364a45e6464f704a2766c7bb02c1f5547ec1b67e90ccfdcb8950",
+    "start": "2027-01-01T15:28:36.688375+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t15": {
+    "elapsed_ns": 7454843125,
+    "end": "2027-01-01T15:21:28.874517+00:00",
+    "reply": "a30ec67763842c7193f547666ceb82ccbea8cf66a98cc67f977571afa91067f8",
+    "request": "7ac4bedce2d4512a35081cb90f739db003cb210b2ec5d299efda3c73deab5713",
+    "start": "2027-01-01T15:21:21.419686+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t16": {
+    "elapsed_ns": 8457419875,
+    "end": "2027-01-01T15:25:58.471475+00:00",
+    "reply": "f24d776238531ca959f717ce71ff8f646aa5eba3316aa2aa616643bb7a243f29",
+    "request": "bfaec324f4295345cc2b55fd49ccfd331544f7f4f829211c5717074cc1418c96",
+    "start": "2027-01-01T15:25:50.014052+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t17": {
+    "elapsed_ns": 8157175459,
+    "end": "2027-01-01T15:25:09.745242+00:00",
+    "reply": "5590f7f76eb87875f07acbc6de936e55c925f89b3b85245d727cf7c5c771baa6",
+    "request": "59fc1bf6a1dba9ad01e4d51650a6d76c3a1b9abe400ee68cebfeec37e7d62f32",
+    "start": "2027-01-01T15:25:01.588062+00:00",
+    "status": "returned"
+  },
+  "claude-edit-t18": {
+    "elapsed_ns": 9714375208,
+    "end": "2027-01-01T15:30:50.559347+00:00",
+    "reply": "23be664e87365a88940dedd32f9c495b19bbdd27e77c821950bbffe2007d2512",
+    "request": "68c5dc6501fdeb6536f8ec2f3e17f6980fcb7d777470b47a24e3b85048464968",
+    "start": "2027-01-01T15:30:40.844971+00:00",
+    "status": "returned"
+  },
+  "claude-original": {
+    "elapsed_ns": 16870234000,
+    "end": "2027-01-01T15:40:27.069555+00:00",
+    "reply": "7e4db3332abb67868b5303c57861b99366e3372ccf61f4a0393ac323f1fda4f6",
+    "request": "162ab53f41b199b4b2d508e80cf4c47a01e89b3b72904f6bebd91a154bfadd83",
+    "start": "2027-01-01T15:40:10.199333+00:00",
+    "status": "returned"
+  },
+  "claude-reverse-1": {
+    "elapsed_ns": 38706780083,
+    "end": "2027-01-01T15:37:28.346582+00:00",
+    "reply": "4ae123f65353020add582598e54acf2bc5afca1991679ff41af28e6ffd5cc1e3",
+    "request": "1767175f8f8045dc2a7476268eb3e6b046a19c066cb8ae4ba468d21a4c872493",
+    "start": "2027-01-01T15:36:49.639864+00:00",
+    "status": "returned"
+  },
+  "claude-reverse-2": {
+    "elapsed_ns": 43716570292,
+    "end": "2027-01-01T15:38:17.732054+00:00",
+    "reply": "33e95b7afed2b220152548ba7e6f9abc670ab19dddcda9b79e87650885be5384",
+    "request": "f81573612aaa1ca4489e5c30edd6a8e50e2c6e39d82076e175f3e0d4ec036592",
+    "start": "2027-01-01T15:37:34.015556+00:00",
+    "status": "returned"
+  },
+  "codex-draft-1": {
+    "elapsed_ns": 40346516708,
+    "end": "2027-01-01T15:33:26.028423+00:00",
+    "reply": "bc34d953b1706457c9952a7cf7171e1327a7e95cc6dfc6aa669aa0118a25beaf",
+    "request": "0419b880732515da4142b0b1e02e67e8055b920a86f6bd6fa75d979def448f36",
+    "start": "2027-01-01T15:32:45.681972+00:00",
+    "status": "returned"
+  },
+  "codex-draft-2": {
+    "elapsed_ns": 49114385709,
+    "end": "2027-01-01T15:35:42.901773+00:00",
+    "reply": "01af33b741447353ba63046a2c1efffea3019ff6304a85775b9aaab4efd42e54",
+    "request": "0358c864d86494573f97b34ca5118c97621d9482929f4ef45dd413ec95226c38",
+    "start": "2027-01-01T15:34:53.787467+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t01": {
+    "elapsed_ns": 13467216959,
+    "end": "2027-01-01T15:27:49.904259+00:00",
+    "reply": "4546979b493390289c4a60371e15ba87ced9ed67a465499b543a3af189e04fc8",
+    "request": "5daac6a34a33b68f7993f86645e5b0e33a2ad7b66412fe8b1313be2626716afa",
+    "start": "2027-01-01T15:27:36.437056+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t02": {
+    "elapsed_ns": 16206377875,
+    "end": "2027-01-01T15:23:16.094635+00:00",
+    "reply": "45fef83ba8d1dab94646afe64177f1fe1097a938dc81eb505724cdd5a3b075ff",
+    "request": "c502f9b2172eb0ffea6326321b64241c33cfeed301c0d221c474c3c77d1d54c5",
+    "start": "2027-01-01T15:22:59.888190+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t03": {
+    "elapsed_ns": 12431220916,
+    "end": "2027-01-01T15:30:11.644485+00:00",
+    "reply": "7b3441202612fb416959c2c4cfa0cea80f9022c6c74a65880bcce31c5bfda19c",
+    "request": "a6b88225d5ce18bcff72e62e5c200ba9ef042f2594f1f3c8662b4084b9e42f88",
+    "start": "2027-01-01T15:29:59.213276+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t04": {
+    "elapsed_ns": 12568294333,
+    "end": "2027-01-01T15:23:31.704324+00:00",
+    "reply": "983a50b553730f3e72a28555d4da2d5f385341896ca7488ce898519cec97b955",
+    "request": "0e9a77a091dbda395c147ea845efab054add636b9643e384c0d53105b368bc7f",
+    "start": "2027-01-01T15:23:19.136018+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t05": {
+    "elapsed_ns": 14002999500,
+    "end": "2027-01-01T15:28:08.875707+00:00",
+    "reply": "7b0039473384cdb569c912fece336e9265aea2e57fbd75c37ddcf2513742e9cb",
+    "request": "a0121ddebd5d102866d2fe54e9e490120edc0b1e3c077bb13df699dfc2329ce8",
+    "start": "2027-01-01T15:27:54.872718+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t06": {
+    "elapsed_ns": 11413448708,
+    "end": "2027-01-01T15:22:08.953376+00:00",
+    "reply": "70f1e642c05ec95c5187f7ca9beb10ebaf4ef124118fba5836272012ca1ead2a",
+    "request": "a8489a06a52a3a529a34b78b64fd53fde7f1d6ecc2ebf44a80c5812efaab88e2",
+    "start": "2027-01-01T15:21:57.539524+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t07": {
+    "elapsed_ns": 14795118666,
+    "end": "2027-01-01T15:31:49.501172+00:00",
+    "reply": "bdc2cddfcc615f9fad4a2b573d08cc7b774e657e1bfb1e9957386d6d4fb2f5d4",
+    "request": "0a2d4142a407428f8d4ce36b797c471de853c17831d4e7cd4a13a8b796781991",
+    "start": "2027-01-01T15:31:34.706070+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t08": {
+    "elapsed_ns": 18671465750,
+    "end": "2027-01-01T15:24:39.401697+00:00",
+    "reply": "66dab1b2773bb0991edd3a31e444f22b6648da1b4967482c438398077eb4adbf",
+    "request": "c70320761efa79cd0828df0a209573d7a0162987e1d8d9efb6ad34ba2dc06659",
+    "start": "2027-01-01T15:24:20.730256+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t09": {
+    "elapsed_ns": 14147820125,
+    "end": "2027-01-01T15:24:16.922588+00:00",
+    "reply": "84c15eee28beb6f826e8539741c62a6e9a0253e811e7da2339fd7abe0c3ab933",
+    "request": "e76f98f0ceeba24f67969e9a1312633b798f2115f90f596bc9112dbf065fe750",
+    "start": "2027-01-01T15:24:02.774781+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t10": {
+    "elapsed_ns": 14109009459,
+    "end": "2027-01-01T15:32:43.080551+00:00",
+    "reply": "ceb4ddfb90c857a69a1517c0fa60bd8df3b533aacc7d79a42f7bf2df3f4dfa1b",
+    "request": "37b3a2d2dd85482e296093c587ae51cd09ac87da8c2815f2e0df096a2bd9ab31",
+    "start": "2027-01-01T15:32:28.971556+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t11": {
+    "elapsed_ns": 14404230375,
+    "end": "2027-01-01T15:22:26.326830+00:00",
+    "reply": "799f3d7b44c7d0406088f649d65373a4b6da1b3326d6f9acefcdc50f6e3d6267",
+    "request": "50a2900dd073717bee8dba51df3f02b5809c5bc78b58f5b393e4a57ff1b12cd6",
+    "start": "2027-01-01T15:22:11.920800+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t12": {
+    "elapsed_ns": 16522077334,
+    "end": "2027-01-01T15:31:31.558408+00:00",
+    "reply": "a2b73b7684e836925857b2c4149b965069118aaa5d944f5e8e82a6a422a22818",
+    "request": "362f188d72a10912884678538d3852b00224c595a958544fb93c339923c74b2d",
+    "start": "2027-01-01T15:31:15.036353+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t13": {
+    "elapsed_ns": 10470997333,
+    "end": "2027-01-01T15:29:20.184296+00:00",
+    "reply": "aba7a5a4b0712fe92161f65407ae66f2362c945b93f86dcdc25bb413b9ac6c29",
+    "request": "516189977551e352cdff18b188ab88bf7ff8261035cdb45c95fcff6f2d0e7b42",
+    "start": "2027-01-01T15:29:09.713308+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t14": {
+    "elapsed_ns": 11905234750,
+    "end": "2027-01-01T15:29:05.091791+00:00",
+    "reply": "7997f6ba3d45f1e0aa461aaad4ba8a2ffae3c710532b29e24ec9a8e39b1611c6",
+    "request": "0246bffe8b4c364a45e6464f704a2766c7bb02c1f5547ec1b67e90ccfdcb8950",
+    "start": "2027-01-01T15:28:53.186569+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t15": {
+    "elapsed_ns": 14528071209,
+    "end": "2027-01-01T15:21:03.290866+00:00",
+    "reply": "238f523f993654926f256a2dc4c1e3350830138ca1438e31a4de37ea89e32187",
+    "request": "7ac4bedce2d4512a35081cb90f739db003cb210b2ec5d299efda3c73deab5713",
+    "start": "2027-01-01T15:20:48.762828+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t16": {
+    "elapsed_ns": 11381706584,
+    "end": "2027-01-01T15:25:43.432945+00:00",
+    "reply": "74dce17d0ab946b8d99f92f8b774e77d84068059cc0f9a5c6542b1cf19fb0a40",
+    "request": "bfaec324f4295345cc2b55fd49ccfd331544f7f4f829211c5717074cc1418c96",
+    "start": "2027-01-01T15:25:32.051246+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t17": {
+    "elapsed_ns": 16084636542,
+    "end": "2027-01-01T15:25:28.885600+00:00",
+    "reply": "7321310280706b879729221179cba5a09f92248685c272629d913f8633e31cdd",
+    "request": "59fc1bf6a1dba9ad01e4d51650a6d76c3a1b9abe400ee68cebfeec37e7d62f32",
+    "start": "2027-01-01T15:25:12.800982+00:00",
+    "status": "returned"
+  },
+  "codex-edit-t18": {
+    "elapsed_ns": 16744303542,
+    "end": "2027-01-01T15:30:32.260645+00:00",
+    "reply": "1d64279cf38858a86bd8eee8b7b66d86b34d050427d22ff8aa0b543d442f2291",
+    "request": "68c5dc6501fdeb6536f8ec2f3e17f6980fcb7d777470b47a24e3b85048464968",
+    "start": "2027-01-01T15:30:15.516361+00:00",
+    "status": "returned"
+  },
+  "codex-original": {
+    "elapsed_ns": 39199384834,
+    "end": "2027-01-01T15:40:03.235118+00:00",
+    "reply": "e59d87e07852c94a854d05b5b96ae1ec2ada45ec79173d80708cb5b45f26f980",
+    "request": "162ab53f41b199b4b2d508e80cf4c47a01e89b3b72904f6bebd91a154bfadd83",
+    "start": "2027-01-01T15:39:24.035794+00:00",
+    "status": "returned"
+  },
+  "codex-reverse-1": {
+    "elapsed_ns": 56130450625,
+    "end": "2027-01-01T15:36:43.566663+00:00",
+    "reply": "e6c55da5d625f5567e4b579ff1b2bff9a5227c4a1baf3394aa1ac93af7c82679",
+    "request": "1767175f8f8045dc2a7476268eb3e6b046a19c066cb8ae4ba468d21a4c872493",
+    "start": "2027-01-01T15:35:47.436308+00:00",
+    "status": "returned"
+  },
+  "codex-reverse-2": {
+    "elapsed_ns": 59649885000,
+    "end": "2027-01-01T15:39:21.384974+00:00",
+    "reply": "c760b827032067f942f9c764435d764335c742a5c4a83f9eb037845039e369ab",
+    "request": "f81573612aaa1ca4489e5c30edd6a8e50e2c6e39d82076e175f3e0d4ec036592",
+    "start": "2027-01-01T15:38:21.735188+00:00",
+    "status": "returned"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Studio drawer inventory",
+  "rule": "A studio files one ochre swatch, then one teal swatch, then one plum swatch. Each color field names the drawer where that swatch goes. Report the contents of the drawer named by the lookup field. List the lowercase color names in filing order, separated by commas without spaces. If that drawer is empty, return none.",
+  "fields": [
+    {"name": "ochre", "values": ["north", "east", "south", "west"]},
+    {"name": "teal", "values": ["north", "east", "south", "west"]},
+    {"name": "plum", "values": ["north", "east", "south", "west"]},
+    {"name": "lookup", "values": ["north", "east", "south", "west"]}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Festival posters",
+  "rule": "Make a poster heading from the town, occasion and activity in that order. Treat each field boundary, underscore or hyphen as a word break. Also start a new word wherever a lowercase letter is immediately followed by an uppercase letter. For each word, uppercase the first character if it is a letter and lowercase all later letters. Leave digits unchanged. Join all words with one space, without leading or trailing spaces.",
+  "fields": [
+    {"name": "town", "values": ["maple_bay", "riverBend", "HIGH-CREEK", "stone_quay"]},
+    {"name": "occasion", "values": ["newYear", "spring-break", "4TH_OF_JULY", "summer_days", "harvest_week", "winterFest"]},
+    {"name": "activity", "values": ["parade", "artFair", "book_swap", "night-market"]}
+  ]
+}

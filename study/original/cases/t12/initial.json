@@ -1,0 +1,9 @@
+{
+  "title": "Exclusive exhibit tags",
+  "rule": "Three galleries list exhibit tags in display order. Each uppercase letter is one tag. Keep a tag if exactly one gallery lists it. Read the galleries in field order, west then south then east, and scan each list from left to right. Write the kept letters in that order without separators. If no tags qualify, return the lowercase word none.",
+  "fields": [
+    {"name": "west", "values": ["AB", "CD", "EF", "AC", "GH"]},
+    {"name": "south", "values": ["BC", "DG", "EF", "HA", "AG"]},
+    {"name": "east", "values": ["CA", "BE", "DH", "FG", "DE"]}
+  ]
+}

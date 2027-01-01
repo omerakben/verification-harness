@@ -1,0 +1,30 @@
+{
+  "repo": "jquast/wcwidth",
+  "project": "wcwidth",
+  "fix": "030b4b53a604e28553a677dcffd64d3f3cb6d64d",
+  "parent": "a1b9a8382ca4848bd2728b71e324d98e9d85747a",
+  "before": {
+    "url": "https://codeload.github.com/jquast/wcwidth/tar.gz/a1b9a8382ca4848bd2728b71e324d98e9d85747a",
+    "sha256": "d7563c4e0631a92a33680ce5dfe7aff2a961ed1b8c0765b62e214183804f2b1c",
+    "root": "wcwidth-a1b9a8382ca4848bd2728b71e324d98e9d85747a",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/jquast/wcwidth/tar.gz/030b4b53a604e28553a677dcffd64d3f3cb6d64d",
+    "sha256": "2b7576c41db6c0736ed977f4df6156dea389bc3b60f48c34846e8947fd6ce26b",
+    "root": "wcwidth-030b4b53a604e28553a677dcffd64d3f3cb6d64d",
+    "license": "LICENSE"
+  },
+  "license": "MIT",
+  "impact": "standard",
+  "reason": "The label shifts horizontally by one cell. The text and total display width are preserved.",
+  "witness": [
+    "PLAY",
+    "7",
+    "-"
+  ],
+  "wrong": "-PLAY--",
+  "right": "--PLAY-",
+  "changed": 12,
+  "size": 100
+}

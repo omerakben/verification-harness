@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "booked",
+      "values": [
+        "AB",
+        "AC",
+        "AS",
+        "BC",
+        "BS",
+        "CS"
+      ]
+    },
+    {
+      "name": "first",
+      "values": [
+        "A",
+        "B",
+        "C",
+        "S"
+      ]
+    },
+    {
+      "name": "second",
+      "values": [
+        "A",
+        "B",
+        "C",
+        "S"
+      ]
+    }
+  ],
+  "rule": "Each letter in booked represents one hold, with A, B and C for clubs and S for staff. Apply first and then second. For each notice, remove the hold with that letter if present, otherwise leave the holds unchanged. Return \"open\" for zero remaining holds or \"reserved\" for any positive number of remaining holds.",
+  "title": "Room status after cancellations"
+}

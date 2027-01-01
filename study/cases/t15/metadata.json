@@ -1,0 +1,30 @@
+{
+  "repo": "python-semver/python-semver",
+  "project": "python-semver",
+  "fix": "9ef41316dbe85f7d0fae6e396c45a1bbf69ebb29",
+  "parent": "bcd151fa63df3053b9f30e698e9ae1020187be1a",
+  "before": {
+    "url": "https://codeload.github.com/python-semver/python-semver/tar.gz/bcd151fa63df3053b9f30e698e9ae1020187be1a",
+    "sha256": "fa745f81bdd5b8334ebba842aac7a6f7ec78aaa691d1a220ebe88e88daed8ac6",
+    "root": "python-semver-bcd151fa63df3053b9f30e698e9ae1020187be1a",
+    "license": "LICENSE.txt"
+  },
+  "after": {
+    "url": "https://codeload.github.com/python-semver/python-semver/tar.gz/9ef41316dbe85f7d0fae6e396c45a1bbf69ebb29",
+    "sha256": "810c5b9f1817268a33388c3e6cbbf26161a40bf421c4d195c6eef7ade4e3b7f6",
+    "root": "python-semver-9ef41316dbe85f7d0fae6e396c45a1bbf69ebb29",
+    "license": "LICENSE.txt"
+  },
+  "license": "BSD-3-Clause",
+  "impact": "high",
+  "reason": "The next preview receives a label that ranks below the current one. A decision based on which preview is newer would select the old one.",
+  "witness": [
+    "coral",
+    "9",
+    "coral"
+  ],
+  "wrong": "2.5.7-coral10",
+  "right": "2.5.8-coral10",
+  "changed": 8,
+  "size": 96
+}

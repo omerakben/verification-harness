@@ -1,0 +1,45 @@
+{
+  "fields": [
+    {
+      "name": "year",
+      "values": [
+        "7",
+        "314",
+        "1066",
+        "1503",
+        "1970",
+        "2025"
+      ]
+    },
+    {
+      "name": "month",
+      "values": [
+        "1",
+        "4",
+        "8",
+        "12"
+      ]
+    },
+    {
+      "name": "day",
+      "values": [
+        "1",
+        "9",
+        "20",
+        "28"
+      ]
+    },
+    {
+      "name": "layout",
+      "values": [
+        "DD/MM/YY",
+        "YY-MM-DD",
+        "DD.MM.YYYY",
+        "YYYY-MM-DD",
+        "MM/DD/YYYY"
+      ]
+    }
+  ],
+  "rule": "Write day and month as two digits each and year as four digits, padding on the left with zeros. Use the order and punctuation in layout. Substitute the day for DD, the month for MM, all four digits of year for YYYY and the rightmost two digits of year for YY. Return the formatted date without spaces.",
+  "title": "Formatted exhibit date"
+}

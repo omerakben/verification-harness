@@ -1,0 +1,9 @@
+{
+  "title": "Catalog shelf assignment",
+  "rule": "A catalog edition consists of the two numbers in series followed by a printing. Each printing ending in -rc comes just before the plain printing of the same number and after all lower numbers. A shelf marked with one or two numbers accepts any edition whose series begins with those numbers. A shelf marked with three numbers requires an exact match on the first two and a printing at least as late as the plain third number. Return keep if the shelf accepts the edition and skip otherwise.",
+  "fields": [
+    {"name": "shelf", "values": ["1", "1.0.1", "1.2", "2", "2.0", "2.1.2"]},
+    {"name": "series", "values": ["1.0", "1.1", "1.2", "2.0", "2.1", "2.2"]},
+    {"name": "printing", "values": ["0-rc", "0", "1-rc", "1", "2-rc", "2"]}
+  ]
+}

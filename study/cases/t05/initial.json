@@ -1,0 +1,10 @@
+{
+  "title": "Museum date stamp",
+  "rule": "Print an exhibit date using the layout exactly as shown. Replace DD with the two-digit day, MM with the two-digit month, YYYY with the four-digit year and YY with the last two digits of the four-digit year. Pad numbers on the left with zeros to reach the required width. Keep the punctuation and add no spaces.",
+  "fields": [
+    {"name": "year", "values": ["7", "314", "1066", "1503", "1970", "2025"]},
+    {"name": "month", "values": ["1", "4", "8", "12"]},
+    {"name": "day", "values": ["1", "9", "20", "28"]},
+    {"name": "layout", "values": ["DD/MM/YY", "YY-MM-DD", "DD.MM.YYYY", "YYYY-MM-DD", "MM/DD/YYYY"]}
+  ]
+}

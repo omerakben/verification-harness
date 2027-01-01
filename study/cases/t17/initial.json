@@ -1,0 +1,9 @@
+{
+  "title": "Gallery display strip",
+  "rule": "A row of exhibit cards starts in the order ABCDEFGHIJ, one letter per card. Leave the first keep cards in place, then remove the next cut cards. Put the extra card immediately after the kept prefix and before all surviving cards to its right. With zero kept cards the extra goes first. If extra is none, add nothing. Return the final row of uppercase letters with no separators.",
+  "fields": [
+    {"name": "keep", "values": ["0", "1", "2", "3", "4"]},
+    {"name": "cut", "values": ["0", "1", "2", "3"]},
+    {"name": "extra", "values": ["none", "K", "L", "M", "N"]}
+  ]
+}

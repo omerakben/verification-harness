@@ -1,0 +1,30 @@
+{
+  "repo": "isaacs/yallist",
+  "project": "yallist",
+  "fix": "95b41807b4ae72d9dc4bc86c6d5a907dc1a1b7ee",
+  "parent": "d240e59f13571b0af1b757711aecadc11d5e759b",
+  "before": {
+    "url": "https://codeload.github.com/isaacs/yallist/tar.gz/d240e59f13571b0af1b757711aecadc11d5e759b",
+    "sha256": "88bfde1bd52006397c1f7562277415b58e1e4806aa9292a56156e2b5c928c8e2",
+    "root": "yallist-d240e59f13571b0af1b757711aecadc11d5e759b",
+    "license": "LICENSE.md"
+  },
+  "after": {
+    "url": "https://codeload.github.com/isaacs/yallist/tar.gz/95b41807b4ae72d9dc4bc86c6d5a907dc1a1b7ee",
+    "sha256": "1e9f5a0b7054105459a1846aea2af0e3dd0556cac707cf2d5197e21ecd766981",
+    "root": "yallist-95b41807b4ae72d9dc4bc86c6d5a907dc1a1b7ee",
+    "license": "LICENSE.md"
+  },
+  "license": "BlueOak-1.0.0",
+  "impact": "standard",
+  "reason": "The added card appears in the wrong display position. The gallery still shows every card that should remain.",
+  "witness": [
+    "1",
+    "0",
+    "K"
+  ],
+  "wrong": "KABCDEFGHIJ",
+  "right": "AKBCDEFGHIJ",
+  "changed": 16,
+  "size": 100
+}

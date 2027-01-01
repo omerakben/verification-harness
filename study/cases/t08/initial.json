@@ -1,0 +1,9 @@
+{
+  "title": "Plant label tray",
+  "rule": "An empty tray holds up to capacity letters in whole plant labels. Add each space-separated word in delivery, from left to right, as one label. Its size is its number of letters. Before adding it, discard the oldest labels one by one until it fits. After all additions, remove the label named by withdraw if it is still there. Discarded labels stay out. Return the total letters remaining as ordinary decimal digits with no padding.",
+  "fields": [
+    {"name": "capacity", "values": ["4", "6", "7", "8", "10"]},
+    {"name": "delivery", "values": ["oak elm", "fern pine", "ash moss elm", "pine elm ash", "oak moss fern", "elm"]},
+    {"name": "withdraw", "values": ["oak", "pine", "elm", "ash", "fern", "moss"]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "repo": "avoidwork/filesize.js",
+  "project": "filesize.js",
+  "fix": "924e20da2bb14b3f232d9690c3225e07bd6ed70a",
+  "parent": "3860489c75050c8f7f45950c13cd31934d288a36",
+  "before": {
+    "url": "https://codeload.github.com/avoidwork/filesize.js/tar.gz/3860489c75050c8f7f45950c13cd31934d288a36",
+    "sha256": "de6a16c0884205f689cb154fe85db909f53137476ed32c81081bc5dbbbed2370",
+    "root": "filesize.js-3860489c75050c8f7f45950c13cd31934d288a36",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/avoidwork/filesize.js/tar.gz/924e20da2bb14b3f232d9690c3225e07bd6ed70a",
+    "sha256": "94560791cecad54b2ddf24b515be6f449f3d4097d65af6c2bcea10b25d5c91d0",
+    "root": "filesize.js-924e20da2bb14b3f232d9690c3225e07bd6ed70a",
+    "license": "LICENSE"
+  },
+  "license": "BSD-3-Clause",
+  "impact": "standard",
+  "reason": "Only the printed size label changes. The archive bytes and stored byte count stay intact.",
+  "witness": [
+    "1000",
+    "5",
+    "2"
+  ],
+  "wrong": "1 kB",
+  "right": "1.01 kB",
+  "changed": 4,
+  "size": 120
+}

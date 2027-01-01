@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "blocks",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "name": "capacity",
+      "values": [
+        "128",
+        "160",
+        "192",
+        "224",
+        "256"
+      ]
+    },
+    {
+      "name": "unused",
+      "values": [
+        "0",
+        "128",
+        "256",
+        "512",
+        "768"
+      ]
+    }
+  ],
+  "rule": "Use blocks as the number of cache blocks and capacity as the size of one block in KiB. Multiply blocks by capacity and convert the total to bytes. Subtract unused, the total number of free bytes. Round the remaining amount to the nearest whole KiB, rounding halfway values up. Express this rounded amount in MiB if it is a whole number of MiB, otherwise in KiB. One KiB equals 1024 bytes and one MiB equals 1024 KiB. Return the decimal integer without leading zeros, one space and the unit spelled KiB or MiB.",
+  "title": "Calculate occupied cache memory"
+}

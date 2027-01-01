@@ -1,0 +1,44 @@
+{
+  "fields": [
+    {
+      "name": "count",
+      "values": [
+        "1250",
+        "15625",
+        "230375",
+        "3400500",
+        "65000750",
+        "980000125"
+      ]
+    },
+    {
+      "name": "places",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "name": "width",
+      "values": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "style",
+      "values": [
+        "left",
+        "right",
+        "center",
+        "zero"
+      ]
+    }
+  ],
+  "rule": "Divide count by 1000. The field places gives the exact number of fractional digits to print. Round to the nearest value at that precision, choosing the larger value in a tie. Keep trailing fractional zeros. Use a period as the decimal point and omit it when places is 0. Append lowercase k directly to the number. Use no grouping or spaces. If the resulting label has fewer than width characters, pad it to width according to style. For left, add underscores on the right. For right, add underscores on the left. For center, split the underscores evenly, putting any extra one on the right. For zero, add zeros on the left. Leave labels of at least width characters intact.",
+  "title": "Aligned count in thousands"
+}

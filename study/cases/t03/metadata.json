@@ -1,0 +1,30 @@
+{
+  "repo": "sindresorhus/camelcase",
+  "project": "camelcase",
+  "fix": "c02f56b1557506103280d96496b1ff8f96803f8c",
+  "parent": "6b271bd43045a6c6f71e815bb7bf24f964767c46",
+  "before": {
+    "url": "https://codeload.github.com/sindresorhus/camelcase/tar.gz/6b271bd43045a6c6f71e815bb7bf24f964767c46",
+    "sha256": "a0e439b921aadf71bcae065590766e818b871f315209c943ddf484e0043ef3eb",
+    "root": "camelcase-6b271bd43045a6c6f71e815bb7bf24f964767c46",
+    "license": "license"
+  },
+  "after": {
+    "url": "https://codeload.github.com/sindresorhus/camelcase/tar.gz/c02f56b1557506103280d96496b1ff8f96803f8c",
+    "sha256": "09fe0f1ca134af3c65f6335e6b4525d1a5a4fc1566740155b404250e634b2f3d",
+    "root": "camelcase-c02f56b1557506103280d96496b1ff8f96803f8c",
+    "license": "license"
+  },
+  "license": "MIT",
+  "impact": "standard",
+  "reason": "Only the capitalization of the displayed edition changes. No record, count or decision depends on this display label.",
+  "witness": [
+    "山",
+    "Book",
+    "label"
+  ],
+  "wrong": "山book",
+  "right": "山Book",
+  "changed": 8,
+  "size": 100
+}

@@ -1,0 +1,34 @@
+{
+  "fields": [
+    {
+      "name": "part",
+      "values": [
+        "brackets",
+        "bases",
+        "hinges",
+        "handles",
+        "cases"
+      ]
+    },
+    {
+      "name": "quantity",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "12"
+      ]
+    },
+    {
+      "name": "style",
+      "values": [
+        "plain",
+        "caps",
+        "counted",
+        "counted_caps"
+      ]
+    }
+  ],
+  "rule": "Use part as the noun, removing its final s when quantity is 1 and retaining it for every other quantity. Write the noun in lowercase for style plain or counted and uppercase for style caps or counted_caps. For style counted or counted_caps, prefix the noun with quantity as supplied and a single space. For style plain or caps, return just the noun.",
+  "title": "Part names and quantities"
+}

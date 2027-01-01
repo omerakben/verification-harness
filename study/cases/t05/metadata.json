@@ -1,0 +1,31 @@
+{
+  "repo": "felixge/node-dateformat",
+  "project": "node-dateformat",
+  "fix": "e45d4027533d6be68b0a20cecaaaf6825216fac3",
+  "parent": "c53e475891130a1fecd3b0d9bc5ebf3820b31b44",
+  "before": {
+    "url": "https://codeload.github.com/felixge/node-dateformat/tar.gz/c53e475891130a1fecd3b0d9bc5ebf3820b31b44",
+    "sha256": "0676f99650900935479673f6f2d450520a9780cda596a2daa287e5ec174dc5a0",
+    "root": "node-dateformat-c53e475891130a1fecd3b0d9bc5ebf3820b31b44",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/felixge/node-dateformat/tar.gz/e45d4027533d6be68b0a20cecaaaf6825216fac3",
+    "sha256": "31ac9d3daeb28a27d45f524fef758daa543185c759c8a4e6175c2b19cf4ac9e8",
+    "root": "node-dateformat-e45d4027533d6be68b0a20cecaaaf6825216fac3",
+    "license": "LICENSE"
+  },
+  "license": "MIT",
+  "impact": "standard",
+  "reason": "The error affects the date printed on an exhibit label. The date stored for the exhibit stays unchanged.",
+  "witness": [
+    "314",
+    "8",
+    "9",
+    "DD/MM/YY"
+  ],
+  "wrong": "09/08/4",
+  "right": "09/08/14",
+  "changed": 64,
+  "size": 480
+}

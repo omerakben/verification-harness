@@ -1,0 +1,9 @@
+{
+  "title": "Export order",
+  "rule": "Three images are listed by filename. A is tile.{source}_edit.{output}, B is tile.{reference}_edit.pdf and C is tile.png_edit.bmp. Replace each braced name by its chosen value, without braces. Order the images by the text before the final dot, breaking ties by the extension after that dot. Compare from left to right in ascending English alphabetical order. Return the three image letters in that order, uppercase with nothing between them.",
+  "fields": [
+    {"name": "source", "values": ["eps", "gif", "jpg", "png", "tif"]},
+    {"name": "output", "values": ["eps", "gif", "jpg", "png", "tif", "webp"]},
+    {"name": "reference", "values": ["eps", "gif", "jpg", "png", "tif"]}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Radio panel",
+  "rule": "Center the label in a display of the chosen width. Each letter and each fill mark takes one cell. If the label already fills or exceeds the width, show it unchanged. Otherwise add copies of the fill mark on both sides so the result occupies the chosen width. Split the added cells as evenly as possible. For an uneven split give the extra cell to the left when the display width is odd and to the right when it is even. Return only the resulting text.",
+  "fields": [
+    {"name": "label", "values": ["AIR", "PLAY", "PAUSE", "STEREO", "MONITOR"]},
+    {"name": "width", "values": ["4", "5", "6", "7", "8"]},
+    {"name": "fill", "values": ["-", "+", "~", "."]}
+  ]
+}

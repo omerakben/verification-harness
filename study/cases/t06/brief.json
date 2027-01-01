@@ -1,0 +1,45 @@
+{
+  "fields": [
+    {
+      "name": "opening",
+      "values": [
+        "5",
+        "9",
+        "10",
+        "13",
+        "17"
+      ]
+    },
+    {
+      "name": "lunch",
+      "values": [
+        "6",
+        "7",
+        "9",
+        "11",
+        "15"
+      ]
+    },
+    {
+      "name": "tea",
+      "values": [
+        "7",
+        "8",
+        "12",
+        "14",
+        "18"
+      ]
+    },
+    {
+      "name": "checkpoint",
+      "values": [
+        "opening",
+        "lunch",
+        "tea",
+        "closing"
+      ]
+    }
+  ],
+  "rule": "Read the decimal counts in time order from opening to lunch to tea to closing. The closing count is 10. Use all counts from opening up to and including the time named by checkpoint. Return their numerical minimum in decimal digits alone, without leading zeros.",
+  "title": "Minimum book count by checkpoint"
+}

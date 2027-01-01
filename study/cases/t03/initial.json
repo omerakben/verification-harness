@@ -1,0 +1,9 @@
+{
+  "title": "Print series label",
+  "rule": "Make a compact label with the series first and the edition second. For heading and heading_caps, uppercase the first character of the series. For label and label_caps, leave the series unchanged. Remove the leading dash from the edition if present and uppercase its first letter. In the two styles ending in _caps, keep the remaining edition letters as written. In the other styles, lowercase them. Characters with no case stay as written. Join the two parts with nothing between them.",
+  "fields": [
+    {"name": "series", "values": ["rose", "山", "pond", "桜", "ridge"]},
+    {"name": "edition", "values": ["Book", "-PDF", "-proof", "Print", "-SVG"]},
+    {"name": "style", "values": ["label", "heading", "label_caps", "heading_caps"]}
+  ]
+}

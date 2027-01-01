@@ -1,0 +1,30 @@
+{
+  "repo": "lodash/lodash",
+  "project": "lodash",
+  "fix": "729d1a57aa77a9c82c8292dcfa0054e4b90060b1",
+  "parent": "73e2562cd172f79a103bad90a9ac5992741b0852",
+  "before": {
+    "url": "https://codeload.github.com/lodash/lodash/tar.gz/73e2562cd172f79a103bad90a9ac5992741b0852",
+    "sha256": "383bf8e834a0dd919b19ae089858cec4cd7041fb69cef17a238fb914e22e2470",
+    "root": "lodash-73e2562cd172f79a103bad90a9ac5992741b0852",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/lodash/lodash/tar.gz/729d1a57aa77a9c82c8292dcfa0054e4b90060b1",
+    "sha256": "63d26ae79434c1f1824ab8305652382b7b41cf8f3567de6ca0e40842f7c34c53",
+    "root": "lodash-729d1a57aa77a9c82c8292dcfa0054e4b90060b1",
+    "license": "LICENSE"
+  },
+  "license": "MIT",
+  "impact": "high",
+  "reason": "The gallery list silently classifies a shared tag as exclusive. This changes which exhibits qualify.",
+  "witness": [
+    "AB",
+    "BC",
+    "BE"
+  ],
+  "wrong": "ACBE",
+  "right": "ACE",
+  "changed": 15,
+  "size": 125
+}

@@ -1,0 +1,36 @@
+{
+  "fields": [
+    {
+      "name": "west",
+      "values": [
+        "AB",
+        "CD",
+        "EF",
+        "AC",
+        "GH"
+      ]
+    },
+    {
+      "name": "south",
+      "values": [
+        "BC",
+        "DG",
+        "EF",
+        "HA",
+        "AG"
+      ]
+    },
+    {
+      "name": "east",
+      "values": [
+        "CA",
+        "BE",
+        "DH",
+        "FG",
+        "DE"
+      ]
+    }
+  ],
+  "rule": "Each letter represents a tag. Keep the letters that occur in exactly one of the three galleries. Read west, then south, then east, preserving left-to-right order within each gallery. Join the kept letters in that order, in uppercase with no separators. Return the lowercase word none if there are no kept letters.",
+  "title": "Gallery tag selection"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Edition filter",
+  "rule": "A design catalog filters editions by comparing a candidate label with a target label. For earlier, same and later, read each label as two whole numbers separated by a dot. Compare the first numbers and, if those tie, compare the second numbers. Earlier requires the candidate to be strictly smaller, same requires both numbers to agree and later requires the candidate to be strictly larger. For literal, require identical printed labels character for character. Return true if the chosen comparison holds and false otherwise, in lowercase.",
+  "fields": [
+    {"name": "candidate", "values": ["1.0", "1.01", "1.1", "1.10", "2.02", "2.2"]},
+    {"name": "mode", "values": ["earlier", "same", "later", "literal"]},
+    {"name": "target", "values": ["1.0", "1.01", "1.1", "1.10", "2.02", "2.2"]}
+  ]
+}

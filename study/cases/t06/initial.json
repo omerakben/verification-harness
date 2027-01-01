@@ -1,0 +1,10 @@
+{
+  "title": "Book cart tally",
+  "rule": "A librarian counts the books on a cart at opening, lunch, tea and closing, in that order. The first three counts are given. The closing count is always 10. Report the smallest count recorded from opening through the selected checkpoint, including both endpoints. Return the count in decimal digits without leading zeros or other text.",
+  "fields": [
+    {"name": "opening", "values": ["5", "9", "10", "13", "17"]},
+    {"name": "lunch", "values": ["6", "7", "9", "11", "15"]},
+    {"name": "tea", "values": ["7", "8", "12", "14", "18"]},
+    {"name": "checkpoint", "values": ["opening", "lunch", "tea", "closing"]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "repo": "sindresorhus/decamelize",
+  "project": "decamelize",
+  "fix": "5fb69c04398199224c9c71ec76dcac2c9eeaf53f",
+  "parent": "0eb37b4e285727dfc93f375e8416775f4aa26f1d",
+  "before": {
+    "url": "https://codeload.github.com/sindresorhus/decamelize/tar.gz/0eb37b4e285727dfc93f375e8416775f4aa26f1d",
+    "sha256": "576eb45b7ffdc23ce889d0ddbebc63765bb3d419951d5cf1248011562707c59c",
+    "root": "decamelize-0eb37b4e285727dfc93f375e8416775f4aa26f1d",
+    "license": "license"
+  },
+  "after": {
+    "url": "https://codeload.github.com/sindresorhus/decamelize/tar.gz/5fb69c04398199224c9c71ec76dcac2c9eeaf53f",
+    "sha256": "a1f13d130c042e0e70bdfdb3e08c0c7a968e9f473c4d468e8fe92c5131538227",
+    "root": "decamelize-5fb69c04398199224c9c71ec76dcac2c9eeaf53f",
+    "license": "license"
+  },
+  "license": "MIT",
+  "impact": "standard",
+  "reason": "The heading has an extra divider inside a word. The underlying list of archive materials stays the same.",
+  "witness": [
+    "PDF",
+    "items",
+    "-"
+  ],
+  "wrong": "archive-pd-fs",
+  "right": "archive-pdfs",
+  "changed": 12,
+  "size": 96
+}

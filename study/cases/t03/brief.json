@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "series",
+      "values": [
+        "rose",
+        "山",
+        "pond",
+        "桜",
+        "ridge"
+      ]
+    },
+    {
+      "name": "edition",
+      "values": [
+        "Book",
+        "-PDF",
+        "-proof",
+        "Print",
+        "-SVG"
+      ]
+    },
+    {
+      "name": "style",
+      "values": [
+        "label",
+        "heading",
+        "label_caps",
+        "heading_caps"
+      ]
+    }
+  ],
+  "rule": "Join series and edition in that order with no separator. For style heading or heading_caps, uppercase the initial character of series and preserve the rest. For style label or label_caps, preserve series as given. Remove any leading hyphen from edition and uppercase its initial letter. Lowercase the rest of edition for label and heading, and preserve it for label_caps and heading_caps. Characters without case stay unchanged.",
+  "title": "Series and edition text"
+}

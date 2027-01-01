@@ -1,0 +1,30 @@
+{
+  "repo": "pypa/packaging",
+  "project": "packaging",
+  "fix": "69307a312b3e4a3d989fd46abc6cbc0acf70adba",
+  "parent": "e9385363dcbdc4494cd1b2438e1f945b42a49422",
+  "before": {
+    "url": "https://codeload.github.com/pypa/packaging/tar.gz/e9385363dcbdc4494cd1b2438e1f945b42a49422",
+    "sha256": "a5ed42a0217c489b693ad392f12ad95d7c5fac59df3c14502dd4e143e676c27f",
+    "root": "packaging-e9385363dcbdc4494cd1b2438e1f945b42a49422",
+    "license": "LICENSE.BSD"
+  },
+  "after": {
+    "url": "https://codeload.github.com/pypa/packaging/tar.gz/69307a312b3e4a3d989fd46abc6cbc0acf70adba",
+    "sha256": "0f736d9995887d2e97ebd5e0e7d07dd74ff57c482f2d69224dc1bfadfe1b5bf2",
+    "root": "packaging-69307a312b3e4a3d989fd46abc6cbc0acf70adba",
+    "license": "LICENSE.BSD"
+  },
+  "license": "BSD-2-Clause",
+  "impact": "high",
+  "reason": "The catalog silently changes its inclusion decision, accepting a different printed edition or discarding an exact match.",
+  "witness": [
+    "1.01",
+    "literal",
+    "1.1"
+  ],
+  "wrong": "true",
+  "right": "false",
+  "changed": 4,
+  "size": 144
+}

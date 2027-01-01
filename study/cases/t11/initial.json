@@ -1,0 +1,9 @@
+{
+  "title": "IT catalogue labels",
+  "rule": "The catalogue supplies a plural noun. For a quantity of 1, remove its final s to name one item. For every other quantity use the supplied plural. Use uppercase letters in caps and counted_caps, lowercase in plain and counted. For counted and counted_caps, print the quantity as given, one space, then the noun. Otherwise print only the noun.",
+  "fields": [
+    {"name": "item", "values": ["folders", "databases", "servers", "printers", "monitors"]},
+    {"name": "quantity", "values": ["0", "1", "2", "12"]},
+    {"name": "style", "values": ["plain", "caps", "counted", "counted_caps"]}
+  ]
+}

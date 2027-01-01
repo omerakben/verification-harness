@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "town",
+      "values": [
+        "maple_bay",
+        "riverBend",
+        "HIGH-CREEK",
+        "stone_quay"
+      ]
+    },
+    {
+      "name": "occasion",
+      "values": [
+        "newYear",
+        "spring-break",
+        "4TH_OF_JULY",
+        "summer_days",
+        "harvest_week",
+        "winterFest"
+      ]
+    },
+    {
+      "name": "activity",
+      "values": [
+        "parade",
+        "artFair",
+        "book_swap",
+        "night-market"
+      ]
+    }
+  ],
+  "rule": "Use town, occasion and activity in that order. In each field, split words at underscores and hyphens, discarding those separators. Also split between any lowercase letter and the uppercase letter immediately after it. In each word, uppercase the character in position one if it is a letter, lowercase all other letters and preserve digits. Return all words joined by single spaces with no outer spaces.",
+  "title": "Event heading"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Print counter display",
+  "rule": "Divide the count by 1000. Round to exactly the requested number of decimal places, taking ties up. Keep trailing fractional zeros. Use a period as the decimal point and omit it for zero places. Append k with no space. If this label is shorter than the width, pad to that width. The left, right and center styles align the label using underscores as padding. Center puts any odd extra underscore on the right. The zero style adds zeros on the left. Never truncate or group digits.",
+  "fields": [
+    {"name": "count", "values": ["1250", "15625", "230375", "3400500", "65000750", "980000125"]},
+    {"name": "places", "values": ["0", "1", "2", "3"]},
+    {"name": "width", "values": ["2", "3", "4", "5"]},
+    {"name": "style", "values": ["left", "right", "center", "zero"]}
+  ]
+}

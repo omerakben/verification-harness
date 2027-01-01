@@ -1,0 +1,30 @@
+{
+  "repo": "isaacs/node-lru-cache",
+  "project": "lru-cache",
+  "fix": "b571d06fec1eb5789d4ba8dd6828466614156740",
+  "parent": "0b6689cc060f7c2b8cb03a79d0098703fb832e23",
+  "before": {
+    "url": "https://codeload.github.com/isaacs/node-lru-cache/tar.gz/0b6689cc060f7c2b8cb03a79d0098703fb832e23",
+    "sha256": "523e7d4dc48072f45db1128f6095f4aa136fcaefef5c6fafab5de5d254a3531d",
+    "root": "node-lru-cache-0b6689cc060f7c2b8cb03a79d0098703fb832e23",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/isaacs/node-lru-cache/tar.gz/b571d06fec1eb5789d4ba8dd6828466614156740",
+    "sha256": "82b9bfd0344c361c49facee30021d1c2c91ce2d900d21aa22d2c3f0877ee8e50",
+    "root": "node-lru-cache-b571d06fec1eb5789d4ba8dd6828466614156740",
+    "license": "LICENSE"
+  },
+  "license": "ISC",
+  "impact": "high",
+  "reason": "The tray silently reports an incorrect letter count. With two three-letter labels, removing one can make the occupied tray appear empty.",
+  "witness": [
+    "6",
+    "oak elm",
+    "oak"
+  ],
+  "wrong": "0",
+  "right": "3",
+  "changed": 32,
+  "size": 180
+}

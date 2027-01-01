@@ -1,0 +1,30 @@
+{
+  "repo": "jpvanhal/inflection",
+  "project": "Inflection",
+  "fix": "9060778b40dfbb160f31ea5fb856699ff31130e3",
+  "parent": "f1db1b3b7298dc1acb777b4a03f23eaccb130235",
+  "before": {
+    "url": "https://codeload.github.com/jpvanhal/inflection/tar.gz/f1db1b3b7298dc1acb777b4a03f23eaccb130235",
+    "sha256": "db9e01c007fcb072302d0c78c8f3b5cb90bc0b14b961a1266724d47f8df6ebec",
+    "root": "inflection-f1db1b3b7298dc1acb777b4a03f23eaccb130235",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/jpvanhal/inflection/tar.gz/9060778b40dfbb160f31ea5fb856699ff31130e3",
+    "sha256": "b152ffd88e7bc02cb8b11896d7a45a2da8355cb9671c38b2c2ea3d3c2cdcb838",
+    "root": "inflection-9060778b40dfbb160f31ea5fb856699ff31130e3",
+    "license": "LICENSE"
+  },
+  "license": "MIT",
+  "impact": "standard",
+  "reason": "The poster heading displays an unwanted space and capital letter. The underlying festival details are unchanged.",
+  "witness": [
+    "maple_bay",
+    "4TH_OF_JULY",
+    "parade"
+  ],
+  "wrong": "Maple Bay 4 Th Of July Parade",
+  "right": "Maple Bay 4th Of July Parade",
+  "changed": 16,
+  "size": 96
+}

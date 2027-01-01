@@ -1,0 +1,38 @@
+{
+  "fields": [
+    {
+      "name": "capacity",
+      "values": [
+        "4",
+        "6",
+        "7",
+        "8",
+        "10"
+      ]
+    },
+    {
+      "name": "delivery",
+      "values": [
+        "oak elm",
+        "fern pine",
+        "ash moss elm",
+        "pine elm ash",
+        "oak moss fern",
+        "elm"
+      ]
+    },
+    {
+      "name": "withdraw",
+      "values": [
+        "oak",
+        "pine",
+        "elm",
+        "ash",
+        "fern",
+        "moss"
+      ]
+    }
+  ],
+  "rule": "Start with an empty tray. The field capacity gives its limit in letters. Read delivery from left to right as space-separated labels. Each label occupies as many letters as its word contains. For each incoming label, discard whole labels from oldest to newest until there is enough free space, then insert the new label. After processing delivery, remove the label matching withdraw if present. Discarded labels never return. Return the total number of letters still in the tray as unpadded decimal digits.",
+  "title": "Letter total for stored plant names"
+}

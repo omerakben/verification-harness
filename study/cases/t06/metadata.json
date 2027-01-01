@@ -1,0 +1,31 @@
+{
+  "repo": "simple-statistics/simple-statistics",
+  "project": "simple-statistics",
+  "fix": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+  "parent": "5ee3e8be581ffd4a4b372d5da11cda8c53a0e6bd",
+  "before": {
+    "url": "https://codeload.github.com/simple-statistics/simple-statistics/tar.gz/5ee3e8be581ffd4a4b372d5da11cda8c53a0e6bd",
+    "sha256": "7ce51ff369df3690a233b731bf92502c505fec688475b70c354fa97b887bdce7",
+    "root": "simple-statistics-5ee3e8be581ffd4a4b372d5da11cda8c53a0e6bd",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/simple-statistics/simple-statistics/tar.gz/f364089afeb65774b72f0a7c303f6407d0f90d4d",
+    "sha256": "2fe80bf69f3292ae0a9665c3550cb04abceba002d70f9207ec6237625f42bb17",
+    "root": "simple-statistics-f364089afeb65774b72f0a7c303f6407d0f90d4d",
+    "license": "LICENSE"
+  },
+  "license": "ISC",
+  "impact": "high",
+  "reason": "The reported minimum can include a later observation. This silently understates the book count for the selected period.",
+  "witness": [
+    "13",
+    "6",
+    "8",
+    "opening"
+  ],
+  "wrong": "6",
+  "right": "13",
+  "changed": 85,
+  "size": 500
+}

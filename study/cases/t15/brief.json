@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "lane",
+      "values": [
+        "aqua",
+        "coral",
+        "lime",
+        "rose"
+      ]
+    },
+    {
+      "name": "counter",
+      "values": [
+        "1",
+        "7",
+        "9",
+        "12",
+        "48",
+        "99"
+      ]
+    },
+    {
+      "name": "requested",
+      "values": [
+        "aqua",
+        "coral",
+        "lime",
+        "rose"
+      ]
+    }
+  ],
+  "rule": "The current stamp is lane immediately followed by counter. The new stamp starts with requested. When requested equals lane, append the decimal digits of counter increased by one. When they differ, append the literal suffix \".1\". Compare the stamps as text from left to right. The first differing character determines the order, with period first, then digits 0 through 9, then letters a through z. If one stamp is a prefix of the other, the shorter stamp comes first. Use \"2.5.7-\" if the new stamp comes after the current stamp and \"2.5.8-\" otherwise. Return that prefix immediately followed by the new stamp, without spaces.",
+  "title": "Preview stamp and prefix"
+}

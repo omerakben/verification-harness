@@ -1,0 +1,35 @@
+{
+  "fields": [
+    {
+      "name": "medium",
+      "values": [
+        "Photo",
+        "PDF",
+        "Book",
+        "CD",
+        "Poster",
+        "DVD"
+      ]
+    },
+    {
+      "name": "form",
+      "values": [
+        "list",
+        "items",
+        "count",
+        "index"
+      ]
+    },
+    {
+      "name": "divider",
+      "values": [
+        "-",
+        "_",
+        ".",
+        "+"
+      ]
+    }
+  ],
+  "rule": "Begin with the word archive followed by medium in lowercase. When form is items, append s directly to the lowercase medium and end the heading. When form is list, count or index, leave the lowercase medium singular and include form as the next word. Return the words joined by exactly one divider between adjacent words, with no spaces.",
+  "title": "Build an archive heading"
+}

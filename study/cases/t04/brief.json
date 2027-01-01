@@ -1,0 +1,36 @@
+{
+  "fields": [
+    {
+      "name": "first",
+      "values": [
+        "N",
+        "NE",
+        "SW",
+        "NSE",
+        "WSW",
+        "ENE"
+      ]
+    },
+    {
+      "name": "second",
+      "values": [
+        "E",
+        "W",
+        "NW",
+        "ES",
+        "WSE"
+      ]
+    },
+    {
+      "name": "separator",
+      "values": [
+        "|",
+        "/",
+        "+",
+        ","
+      ]
+    }
+  ],
+  "rule": "Return the heading, the first route and the second route on three lines in that order. Give the heading one cell per letter of first, with P in its final cell and empty strings in the others. Use one cell per route letter. Extend the shorter route on the right with one period (.) per missing cell so the routes have equal length. On each line place separator between each pair of adjacent cells, including empty cells. Use one newline between lines, no spaces and no trailing newline.",
+  "title": "Two routes with a heading"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Archive shelf headings",
+  "rule": "Make a lowercase heading. The first word is archive. The second is the medium in lowercase. For items, append s to the second word and finish there. For list, count and index, keep the medium singular and use the form as a third word. Join the words with one copy of the chosen divider between each pair of words. Add no spaces.",
+  "fields": [
+    {"name": "medium", "values": ["Photo", "PDF", "Book", "CD", "Poster", "DVD"]},
+    {"name": "form", "values": ["list", "items", "count", "index"]},
+    {"name": "divider", "values": ["-", "_", ".", "+"]}
+  ]
+}

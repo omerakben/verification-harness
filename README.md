@@ -4,7 +4,9 @@ Can an AI assistant improve eight regression tests when a conventional generator
 
 [Protocol](docs/protocol.md) · [Sampling](docs/sampling.md) · [Eligibility decisions](docs/amendment-01.md) · [Methods](docs/methods.md)
 
-**Study 03 is running.** The public record now commits to all 18 historical cases, 3,054 allowed inputs, independent rules, conventional controls, author prompts and the review procedure. The [method lock](locks/methods.json) contains their hashes. Cases and answers stay private until the submissions are sealed. Commands that depend on the empirical data will be usable after disclosure.
+**[Study 03 · First results](docs/authoring.md)**. AI edits detected 14 of 18 historical bugs. A conventional optimizer detected 11 with the same eight-test budget and three-edit cap. The AI edits lost one higher-impact detection and missed the registered decision rule. Drafting all eight tests from scratch is worth further study.
+
+All 18 projects, 3,054 allowed inputs, controls, replies and historical replays are public. They are now retired from blind use. The [method lock](locks/methods.json) and [submission lock](locks/submissions.json) were published before the comparison. The machine review and maintenance trial is running.
 
 ## Try it now
 
@@ -13,6 +15,9 @@ Use a POSIX shell and Python 3.12 or later from the project root. No package ins
 ```sh
 python3 -m verify demo
 python3 -m verify demo --output-prompt
+python3 -m verify list
+python3 -m verify score
+python3 -m analysis.diagnostics
 python3 -m unittest discover
 ```
 

@@ -1,0 +1,9 @@
+{
+  "title": "Rehearsal room availability",
+  "rule": "The room starts with two holds on it, given by the two letters in booked. A, B and C are club holds and S is a staff hold. Process the first and second cancellation notices in order. Each notice removes the matching hold if present. An absent or already cancelled hold has no effect. Return open if the room has no holds left and reserved otherwise. Use exactly that one lowercase word.",
+  "fields": [
+    {"name": "booked", "values": ["AB", "AC", "AS", "BC", "BS", "CS"]},
+    {"name": "first", "values": ["A", "B", "C", "S"]},
+    {"name": "second", "values": ["A", "B", "C", "S"]}
+  ]
+}

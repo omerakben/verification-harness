@@ -1,0 +1,30 @@
+{
+  "repo": "sindresorhus/pretty-bytes",
+  "project": "pretty-bytes",
+  "fix": "059c979e92cd24fa5836ef8eb8a07006700ab53a",
+  "parent": "fd7eb38e1051b3da24a83ff3bde48ba15bcbbdf9",
+  "before": {
+    "url": "https://codeload.github.com/sindresorhus/pretty-bytes/tar.gz/fd7eb38e1051b3da24a83ff3bde48ba15bcbbdf9",
+    "sha256": "d9e71fc81adb40ed6185d089a5b97dc9b93f8164e1af4b159a16a44fce36ca93",
+    "root": "pretty-bytes-fd7eb38e1051b3da24a83ff3bde48ba15bcbbdf9",
+    "license": "license"
+  },
+  "after": {
+    "url": "https://codeload.github.com/sindresorhus/pretty-bytes/tar.gz/059c979e92cd24fa5836ef8eb8a07006700ab53a",
+    "sha256": "db6dea2dc9b9147126d22a5c4f8ed3cf56e541029401af8a667eb78ae739adbc",
+    "root": "pretty-bytes-059c979e92cd24fa5836ef8eb8a07006700ab53a",
+    "license": "license"
+  },
+  "license": "MIT",
+  "impact": "standard",
+  "reason": "The label uses a smaller unit than the display requires. Both labels describe the same rounded amount of occupied memory.",
+  "witness": [
+    "4",
+    "256",
+    "512"
+  ],
+  "wrong": "1024 KiB",
+  "right": "1 MiB",
+  "changed": 3,
+  "size": 100
+}

@@ -1,0 +1,200 @@
+{
+  "original-t01": {
+    "at": "2026-12-05T15:02:01Z",
+    "fix": "9060778b40dfbb160f31ea5fb856699ff31130e3",
+    "parents": [
+      "f1db1b3b7298dc1acb777b4a03f23eaccb130235"
+    ],
+    "tree": "1b74cc9f93471b7f5f338c0c87d154aa97debcac",
+    "url": "https://github.com/jpvanhal/inflection/commit/9060778b40dfbb160f31ea5fb856699ff31130e3"
+  },
+  "original-t11": {
+    "at": "2019-05-25T05:00:39Z",
+    "fix": "c46c6af6998a11c92212feea004f67cb2e76124c",
+    "parents": [
+      "e2ed8d18e16e606820023d74c2c524161780dcd9"
+    ],
+    "tree": "6e46913969211bbda06d73bc21974e5531fb9d78",
+    "url": "https://github.com/plurals/pluralize/commit/c46c6af6998a11c92212feea004f67cb2e76124c"
+  },
+  "original-t12": {
+    "at": "2016-10-27T07:06:59Z",
+    "fix": "729d1a57aa77a9c82c8292dcfa0054e4b90060b1",
+    "parents": [
+      "73e2562cd172f79a103bad90a9ac5992741b0852"
+    ],
+    "tree": "b3c81d054e3baaac52e1d50a2c3319afb3678ddf",
+    "url": "https://github.com/lodash/lodash/commit/729d1a57aa77a9c82c8292dcfa0054e4b90060b1"
+  },
+  "original-t16": {
+    "at": "2026-01-14T04:12:15Z",
+    "fix": "17585db96d3196171d4e26a1f4ea3c648592ad20",
+    "parents": [
+      "a13ebb9b357cbbd794584df1b6cae6122bf68966"
+    ],
+    "tree": "3dde3867960bff94ca808d19a3b62ed6c7cab643",
+    "url": "https://github.com/d3/d3-format/commit/17585db96d3196171d4e26a1f4ea3c648592ad20"
+  },
+  "t01": {
+    "at": "2026-03-27T00:17:05Z",
+    "fix": "69307a312b3e4a3d989fd46abc6cbc0acf70adba",
+    "parents": [
+      "e9385363dcbdc4494cd1b2438e1f945b42a49422"
+    ],
+    "tree": "bf87647acdc18f153bbb69609127b254cb56a9b7",
+    "url": "https://github.com/pypa/packaging/commit/69307a312b3e4a3d989fd46abc6cbc0acf70adba"
+  },
+  "t02": {
+    "at": "2023-05-06T19:53:33Z",
+    "fix": "06e0e7d5a0edf37bf6fa2d3d77c7849a5b880803",
+    "parents": [
+      "ccba923431739f6fadd16ac0cd9fe77172c819e8"
+    ],
+    "tree": "836bd074f906bcd6a3ba43515160d3640a9be6ad",
+    "url": "https://github.com/angus-c/just/commit/06e0e7d5a0edf37bf6fa2d3d77c7849a5b880803"
+  },
+  "t03": {
+    "at": "2026-12-17T13:25:10Z",
+    "fix": "c02f56b1557506103280d96496b1ff8f96803f8c",
+    "parents": [
+      "6b271bd43045a6c6f71e815bb7bf24f964767c46"
+    ],
+    "tree": "832ab63477f1982835bc1eaff24e2e2fbc6edc60",
+    "url": "https://github.com/sindresorhus/camelcase/commit/c02f56b1557506103280d96496b1ff8f96803f8c"
+  },
+  "t04": {
+    "at": "2026-12-29T22:43:57Z",
+    "fix": "ae4624ca7f8775f86ddae30f3aaea742e993b4f8",
+    "parents": [
+      "8487d546de4feefba0c5a211ecb8b8647c029c8e"
+    ],
+    "tree": "28d9ee023fb38cd8bc0d8766b82c29616a511f4e",
+    "url": "https://github.com/astanin/python-tabulate/commit/ae4624ca7f8775f86ddae30f3aaea742e993b4f8"
+  },
+  "t05": {
+    "at": "2026-10-10T17:45:55Z",
+    "fix": "e45d4027533d6be68b0a20cecaaaf6825216fac3",
+    "parents": [
+      "c53e475891130a1fecd3b0d9bc5ebf3820b31b44"
+    ],
+    "tree": "6b0e58184895f134f458c506b31bc6023bfbf790",
+    "url": "https://github.com/felixge/node-dateformat/commit/e45d4027533d6be68b0a20cecaaaf6825216fac3"
+  },
+  "t06": {
+    "at": "2026-09-29T18:57:41Z",
+    "fix": "f364089afeb65774b72f0a7c303f6407d0f90d4d",
+    "parents": [
+      "5ee3e8be581ffd4a4b372d5da11cda8c53a0e6bd"
+    ],
+    "tree": "109d9dc02d8f4c07535e9742c53707f0c1e7ae91",
+    "url": "https://github.com/simple-statistics/simple-statistics/commit/f364089afeb65774b72f0a7c303f6407d0f90d4d"
+  },
+  "t07": {
+    "at": "2026-07-15T20:40:02Z",
+    "fix": "1bf68aaf447c851d7e7d1c6c604252f06b6dff70",
+    "parents": [
+      "b543bdce8771b6e7a7dae0c6745ddf7e80299797"
+    ],
+    "tree": "0f9d6e76f18f91bf0ca1cc1d30139030dab6e31a",
+    "url": "https://github.com/SethMMorton/natsort/commit/1bf68aaf447c851d7e7d1c6c604252f06b6dff70"
+  },
+  "t08": {
+    "at": "2022-04-30T02:36:08Z",
+    "fix": "b571d06fec1eb5789d4ba8dd6828466614156740",
+    "parents": [
+      "0b6689cc060f7c2b8cb03a79d0098703fb832e23"
+    ],
+    "tree": "6d120f601c95858acaf4bfc11305c98b65ca34f7",
+    "url": "https://github.com/isaacs/node-lru-cache/commit/b571d06fec1eb5789d4ba8dd6828466614156740"
+  },
+  "t09": {
+    "at": "2026-01-25T00:58:12Z",
+    "fix": "030b4b53a604e28553a677dcffd64d3f3cb6d64d",
+    "parents": [
+      "a1b9a8382ca4848bd2728b71e324d98e9d85747a"
+    ],
+    "tree": "538704452d4a2ca2777f30bf3fbf206f9fd94816",
+    "url": "https://github.com/jquast/wcwidth/commit/030b4b53a604e28553a677dcffd64d3f3cb6d64d"
+  },
+  "t10": {
+    "at": "2026-12-29T14:06:06Z",
+    "fix": "924e20da2bb14b3f232d9690c3225e07bd6ed70a",
+    "parents": [
+      "3860489c75050c8f7f45950c13cd31934d288a36"
+    ],
+    "tree": "e7db51fd092db44dd5ccf7b7871066332605a72c",
+    "url": "https://github.com/avoidwork/filesize.js/commit/924e20da2bb14b3f232d9690c3225e07bd6ed70a"
+  },
+  "t11": {
+    "at": "2019-05-25T05:00:39Z",
+    "fix": "c46c6af6998a11c92212feea004f67cb2e76124c",
+    "parents": [
+      "e2ed8d18e16e606820023d74c2c524161780dcd9"
+    ],
+    "tree": "6e46913969211bbda06d73bc21974e5531fb9d78",
+    "url": "https://github.com/plurals/pluralize/commit/c46c6af6998a11c92212feea004f67cb2e76124c"
+  },
+  "t12": {
+    "at": "2026-10-13T09:56:28Z",
+    "fix": "5fb69c04398199224c9c71ec76dcac2c9eeaf53f",
+    "parents": [
+      "0eb37b4e285727dfc93f375e8416775f4aa26f1d"
+    ],
+    "tree": "d31965824fc365ecbf8e50c1cb40aca128877648",
+    "url": "https://github.com/sindresorhus/decamelize/commit/5fb69c04398199224c9c71ec76dcac2c9eeaf53f"
+  },
+  "t13": {
+    "at": "2024-05-22T15:50:58Z",
+    "fix": "858cc82dff7eac9ff9a56181132d66d0e09a803c",
+    "parents": [
+      "1eaf0fb982e6c905342e7fac3cb43574231a22f5"
+    ],
+    "tree": "c22e343f028e887e279482a3d2200c9810dd4d04",
+    "url": "https://github.com/npm/ini/commit/858cc82dff7eac9ff9a56181132d66d0e09a803c"
+  },
+  "t14": {
+    "at": "2026-06-19T18:22:00Z",
+    "fix": "9c8692ae05416e9dbe88d95ffe2b80e6964550fe",
+    "parents": [
+      "8640bd68f1653e504b53e9be4030eccdfe4c307a"
+    ],
+    "tree": "1f453b3ba1b2226d4d14f8031d880aeb7b8f7b62",
+    "url": "https://github.com/npm/node-semver/commit/9c8692ae05416e9dbe88d95ffe2b80e6964550fe"
+  },
+  "t15": {
+    "at": "2026-10-21T07:53:55Z",
+    "fix": "9ef41316dbe85f7d0fae6e396c45a1bbf69ebb29",
+    "parents": [
+      "bcd151fa63df3053b9f30e698e9ae1020187be1a"
+    ],
+    "tree": "cb6013269933d1903bda41e2619c74c455c4fecd",
+    "url": "https://github.com/python-semver/python-semver/commit/9ef41316dbe85f7d0fae6e396c45a1bbf69ebb29"
+  },
+  "t16": {
+    "at": "2026-08-28T15:34:25Z",
+    "fix": "059c979e92cd24fa5836ef8eb8a07006700ab53a",
+    "parents": [
+      "fd7eb38e1051b3da24a83ff3bde48ba15bcbbdf9"
+    ],
+    "tree": "a5e7e4590f293848990c250de4a7917d542328c6",
+    "url": "https://github.com/sindresorhus/pretty-bytes/commit/059c979e92cd24fa5836ef8eb8a07006700ab53a"
+  },
+  "t17": {
+    "at": "2024-04-09T19:15:02Z",
+    "fix": "95b41807b4ae72d9dc4bc86c6d5a907dc1a1b7ee",
+    "parents": [
+      "d240e59f13571b0af1b757711aecadc11d5e759b"
+    ],
+    "tree": "e09f05c38b84f578f3f4a377d042f86e8c7eab23",
+    "url": "https://github.com/isaacs/yallist/commit/95b41807b4ae72d9dc4bc86c6d5a907dc1a1b7ee"
+  },
+  "t18": {
+    "at": "2017-05-15T01:26:14Z",
+    "fix": "a89505ba7e9aa275e281ac3909d88a4b5c584d5c",
+    "parents": [
+      "7d86c36718c2674b5e116c85e1b9e72eb4d23fa5"
+    ],
+    "tree": "fb0f6480d77a063b602a96beacb8023b94956c44",
+    "url": "https://github.com/jmespath/jmespath.py/commit/a89505ba7e9aa275e281ac3909d88a4b5c584d5c"
+  }
+}

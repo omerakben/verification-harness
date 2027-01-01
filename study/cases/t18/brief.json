@@ -1,0 +1,36 @@
+{
+  "fields": [
+    {
+      "name": "base",
+      "values": [
+        "1.5",
+        "2.5",
+        "3",
+        "5.0",
+        "8.5",
+        "20"
+      ]
+    },
+    {
+      "name": "scale",
+      "values": [
+        "e-1",
+        "e0",
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "name": "minimum",
+      "values": [
+        "2",
+        "8",
+        "23",
+        "50",
+        "120"
+      ]
+    }
+  ],
+  "rule": "The three readings are 8, a variable reading and 48, in that order. Form the variable reading by appending scale to base in scientific notation. For e-1, e0, e1 and e2, multiply base by 0.1, 1, 10 and 100 respectively. Count each reading whose value is greater than or equal to minimum, counting repeated values separately. Return the count as one decimal digit.",
+  "title": "Light readings at or above the minimum"
+}

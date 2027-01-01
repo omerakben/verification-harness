@@ -1,0 +1,30 @@
+# Eligibility audit of the revised candidates
+
+1 January 2027 · Independent review before enrollment
+
+**Add A07 and B/compound to the strict subset.** The resulting 11 cases are A01, A05, A07, B01, B03, B/compound, B06, C01, C02, C03 and C04. B07 and C08 have direct evidence of intentional formatting fixes. Keep them in the broader comparison with the qualifications below. The coordinator decides final enrollment separately.
+
+The same strict rule applies as in the original audit. Require a prior rule or clear invariant, no earlier test or snapshot endorsing the changed answer, and no later revision in the same pull request changing that answer on the grid.
+
+| Candidate | Fix and parent | Changed | Strict set | Evidence |
+|---|---|---|---|---|
+| A07 | [packaging](https://github.com/pypa/packaging/commit/69307a312b3e4a3d989fd46abc6cbc0acf70adba) · [parent](https://github.com/pypa/packaging/commit/e9385363dcbdc4494cd1b2438e1f945b42a49422) | 4/144 | Keep | [PEP 440](https://peps.python.org/pep-0440/#arbitrary-equality) requires string equality. [Issue 978](https://github.com/pypa/packaging/issues/978) shows asymmetric normalization. The [new checks](https://github.com/pypa/packaging/blob/69307a312b3e4a3d989fd46abc6cbc0acf70adba/tests/test_specifiers.py#L694-L707) distinguish printed strings from parsed objects. The adapter uses a single specifier on digits and dots. |
+| B/compound | [pluralize](https://github.com/plurals/pluralize/commit/c46c6af6998a11c92212feea004f67cb2e76124c) · [parent](https://github.com/plurals/pluralize/commit/e2ed8d18e16e606820023d74c2c524161780dcd9) | 4/80 | Keep | The [earlier test loop](https://github.com/plurals/pluralize/blob/e2ed8d18e16e606820023d74c2c524161780dcd9/test.js#L716-L730) requires the singular at one. The patch adds the [database pair](https://github.com/plurals/pluralize/blob/c46c6af6998a11c92212feea004f67cb2e76124c/test.js#L611-L612). The old result “databasis” is wrong for an IT catalogue. This resolves the two senses of the withdrawn “bases” example. |
+| B07 | [decamelize](https://github.com/sindresorhus/decamelize/commit/5fb69c04398199224c9c71ec76dcac2c9eeaf53f) · [parent](https://github.com/sindresorhus/decamelize/commit/0eb37b4e285727dfc93f375e8416775f4aa26f1d) | 12/96 | Omit | The [old rule](https://github.com/sindresorhus/decamelize/blob/0eb37b4e285727dfc93f375e8416775f4aa26f1d/index.js#L55-L59) split a final capital before lowercase letters. The patch exempts terminal plural abbreviations. The [new checks](https://github.com/sindresorhus/decamelize/blob/5fb69c04398199224c9c71ec76dcac2c9eeaf53f/test.js#L166-L199) acknowledge a competing interpretation. The worker avoids the patch’s separate casing and separator changes. |
+| C08 | [pretty-bytes](https://github.com/sindresorhus/pretty-bytes/commit/059c979e92cd24fa5836ef8eb8a07006700ab53a) · [parent](https://github.com/sindresorhus/pretty-bytes/commit/fd7eb38e1051b3da24a83ff3bde48ba15bcbbdf9) | 3/100 | Omit | The [parent examples](https://github.com/sindresorhus/pretty-bytes/blob/fd7eb38e1051b3da24a83ff3bde48ba15bcbbdf9/readme.md#L79-L94) promote at an exact boundary. They leave promotion after rounding open. The [new checks](https://github.com/sindresorhus/pretty-bytes/blob/059c979e92cd24fa5836ef8eb8a07006700ab53a/test.js#L77-L90) require it. Both labels denote the same rounded amount. [PR 91](https://github.com/sindresorhus/pretty-bytes/pull/91) reported this and closed unmerged. The [release notes](https://github.com/sindresorhus/pretty-bytes/releases/tag/v7.1.2) identify the selected fix. |
+
+## Grid and sample checks
+
+The B curator recorded a departure from the single-grid plan after seeing the original qualification counts. All five nouns changed. The project, pins, quantities, styles and number of differences stayed the same. Count this project once and preserve the withdrawn grid separately.
+
+I derived 23 differences across 420 combinations from the four patches and input options. Two zero-padded candidates each change two literal comparisons. One singular noun repeats across four styles. Three plural abbreviations repeat across four dividers. The memory display changes only for four 256 KiB blocks with 128, 256 or 512 bytes free. These examples concentrate differences in a few conditions.
+
+The revised pool totals 369 differences in 3,054 combinations. The strict subset has 266 in 2,186. These are challenge counts. Use projects as the units of comparison.
+
+## Dependence and disclosure
+
+GitHub lists 18 repositories, 14 owner accounts and 16 fix author accounts. B02, B07 and C08 share an owner, author and committer. B07 [describes B02 as its inverse](https://github.com/sindresorhus/decamelize/blob/0eb37b4e285727dfc93f375e8416775f4aa26f1d/readme.md#L78-L81). B01 and B03 share an owner and committer. C01 and C05 share an organization. Check the effect of dropping each group in turn. A03, A07 and C01 concern versions, while C03 and C08 concern data sizes. Their specific operations differ.
+
+I found no explicit model credit for these four changes in the reviewed commit and associated discussion records. The [A03 issue](https://github.com/python-semver/python-semver/issues/499) and [pull request](https://github.com/python-semver/python-semver/pull/500) credit Codex with discovery, reproduction and preparation. The [C04 pull request](https://github.com/felixge/node-dateformat/pull/189) credits Codex with investigation, implementation and regression tests. Report a separate comparison excluding A03 and C04. A missing credit cannot rule out assistance.
+
+Each fix matches the recorded sole parent and adds upstream tests without removing assertions. I found no contrary parent assertion on these grids. All 40 references in the four histories resolved across 32 pages. I checked 27 source ranges and the PEP anchor. The designated license texts match across each pair. A07 permits BSD-2-Clause and the other three use MIT. I inspected sources and adapters without running historical code or viewing study test selections, submissions, independent expectations or comparative outcomes.

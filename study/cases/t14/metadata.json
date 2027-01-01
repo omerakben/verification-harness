@@ -1,0 +1,30 @@
+{
+  "repo": "npm/node-semver",
+  "project": "node-semver",
+  "fix": "9c8692ae05416e9dbe88d95ffe2b80e6964550fe",
+  "parent": "8640bd68f1653e504b53e9be4030eccdfe4c307a",
+  "before": {
+    "url": "https://codeload.github.com/npm/node-semver/tar.gz/8640bd68f1653e504b53e9be4030eccdfe4c307a",
+    "sha256": "956e366e2528bf10715e4043cf864fa52c3e82298249ef5365ddfbbfd2c156c3",
+    "root": "node-semver-8640bd68f1653e504b53e9be4030eccdfe4c307a",
+    "license": "LICENSE"
+  },
+  "after": {
+    "url": "https://codeload.github.com/npm/node-semver/tar.gz/9c8692ae05416e9dbe88d95ffe2b80e6964550fe",
+    "sha256": "57e73bafbf080db1f142b516a9c9502a620dc2f4d5b0ddba2e602409ed6cea7c",
+    "root": "node-semver-9c8692ae05416e9dbe88d95ffe2b80e6964550fe",
+    "license": "LICENSE"
+  },
+  "license": "ISC",
+  "impact": "high",
+  "reason": "The catalog silently skips an eligible edition. The shelf assignment decision changes.",
+  "witness": [
+    "1.2",
+    "1.2",
+    "0-rc"
+  ],
+  "wrong": "skip",
+  "right": "keep",
+  "changed": 4,
+  "size": 216
+}

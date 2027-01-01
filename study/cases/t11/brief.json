@@ -1,0 +1,34 @@
+{
+  "fields": [
+    {
+      "name": "item",
+      "values": [
+        "folders",
+        "databases",
+        "servers",
+        "printers",
+        "monitors"
+      ]
+    },
+    {
+      "name": "quantity",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "12"
+      ]
+    },
+    {
+      "name": "style",
+      "values": [
+        "plain",
+        "caps",
+        "counted",
+        "counted_caps"
+      ]
+    }
+  ],
+  "rule": "Use item without its final s when quantity is 1 and use item unchanged for all other quantities. For style plain or counted, write the noun in lowercase. For caps or counted_caps, write it in uppercase. Return the noun alone for plain or caps. For counted or counted_caps, return quantity as supplied, one space and the noun.",
+  "title": "Format an item label"
+}

@@ -1,0 +1,37 @@
+{
+  "fields": [
+    {
+      "name": "candidate",
+      "values": [
+        "1.0",
+        "1.01",
+        "1.1",
+        "1.10",
+        "2.02",
+        "2.2"
+      ]
+    },
+    {
+      "name": "mode",
+      "values": [
+        "earlier",
+        "same",
+        "later",
+        "literal"
+      ]
+    },
+    {
+      "name": "target",
+      "values": [
+        "1.0",
+        "1.01",
+        "1.1",
+        "1.10",
+        "2.02",
+        "2.2"
+      ]
+    }
+  ],
+  "rule": "Test candidate against target using mode. For earlier, same and later, compare the whole numbers before the dots, then the whole numbers after the dots if the first numbers are equal. These modes require candidate to be strictly smaller, equal or strictly larger, respectively. For literal, compare candidate and target for exact character equality. Return the lowercase string true when the test succeeds and false otherwise.",
+  "title": "Compare edition labels"
+}

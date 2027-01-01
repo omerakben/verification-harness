@@ -1,0 +1,39 @@
+{
+  "fields": [
+    {
+      "name": "shelf",
+      "values": [
+        "1",
+        "1.0.1",
+        "1.2",
+        "2",
+        "2.0",
+        "2.1.2"
+      ]
+    },
+    {
+      "name": "series",
+      "values": [
+        "1.0",
+        "1.1",
+        "1.2",
+        "2.0",
+        "2.1",
+        "2.2"
+      ]
+    },
+    {
+      "name": "printing",
+      "values": [
+        "0-rc",
+        "0",
+        "1-rc",
+        "1",
+        "2-rc",
+        "2"
+      ]
+    }
+  ],
+  "rule": "Compare the dot-separated numbers in shelf with those in series. Each of the first two positions specified by shelf must match the corresponding position in series. If shelf specifies a third number, printing must be at least the plain printing of that number. Order printings by increasing number, placing the version with -rc immediately before the plain version of each number. Return \"keep\" if all applicable conditions hold and \"skip\" otherwise.",
+  "title": "Edition placement"
+}

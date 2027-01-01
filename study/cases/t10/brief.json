@@ -1,0 +1,36 @@
+{
+  "fields": [
+    {
+      "name": "payload",
+      "values": [
+        "1000",
+        "1100",
+        "1250",
+        "2000",
+        "2130",
+        "3270"
+      ]
+    },
+    {
+      "name": "header",
+      "values": [
+        "0",
+        "5",
+        "12",
+        "20",
+        "35"
+      ]
+    },
+    {
+      "name": "places",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  ],
+  "rule": "Add payload and header in bytes, then divide the sum by 1000. Use places to set the number of fractional digits. Round the exact quotient to the nearest value at that precision, choosing the larger value in a tie. Use a period for the decimal point, strip trailing zeros from the fractional part and omit the period if the fractional part is empty. Append one space followed by kB.",
+  "title": "Archive size in decimal kilobytes"
+}
