@@ -30,4 +30,8 @@ python3 -m verify demo --adapter "$(command -v node)" "$PWD/examples/keep.cjs"
 
 The interface reads a prompt on standard input and returns a JSON object keyed by task. It works with people, scripts and models. Run only trusted adapters. The fresh process and reduced environment do not isolate the filesystem. The [methods](docs/methods.md) specify validation and budgets.
 
-This autonomous study measures machine time. A separate kit will support anonymous, timed human replication. The original software and documentation use the [MIT license](LICENSE). Historical projects retain their licenses.
+## Run the human pilot offline
+
+Download the project and open [human-trial.html](human-trial.html) locally. Choose a [synthetic packet](examples/rehearsal) to try authoring, review or maintenance. The [coordinator guide](kit/README.md) covers fresh cases, consent, 15 randomized participants, collection and scoring. Do not use released cases for a new blind claim. No human data were collected here.
+
+The original software and documentation use the [MIT license](LICENSE). Historical projects retain their licenses.

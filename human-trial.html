@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Participant session · Verification Harness</title>
+<style>
+:root{
+  color-scheme:light;
+  --ink:#102e37;--secondary:#415960;--muted:#586a6b;--paper:#f4f4ec;--surface:#fffefa;
+  --line:#cbd4cf;--edge:#73888a;--green:#00694d;--tint:#e1f1e6;--accent:#ffb260;
+  --alert:#9a3216;--warm:#fff1dc;--blue:#164da4;--soft:#ebf2fb;
+  --serif:Georgia,'Times New Roman',serif;--mono:ui-monospace,'SF Mono',Consolas,monospace;
+  font:100%/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);background:var(--paper)
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,fieldset,pre{margin:0}
+body{min-block-size:100vh;min-block-size:100dvh}
+h1,h2,h3{line-height:1.12;text-wrap:balance}
+h1{font:normal clamp(2.25rem,1.7rem + 2.4vw,4.2rem)/1.05 var(--serif);letter-spacing:-.042em}
+h2{font:normal clamp(1.65rem,1.4rem + .8vw,2.2rem)/1.18 var(--serif);letter-spacing:-.026em}
+h3{font-size:1.08rem}
+a{color:var(--green);text-underline-offset:.2em}
+p,li,code,dd,td,th,legend,h1,h2,h3,span{overflow-wrap:anywhere}
+p{max-inline-size:74ch}
+code,kbd,pre,time{font-family:var(--mono);font-size:.923em;font-variant-numeric:tabular-nums}
+code,pre{white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2}
+ul,ol{padding-inline-start:1.25rem;margin-block:.5rem}
+li+li{margin-block-start:.5rem}
+[hidden]{display:none!important}
+.wrap{inline-size:min(100% - clamp(2rem,6vw,6rem),76rem);margin-inline:auto}
+.top{background:var(--ink);color:white}
+.top .wrap,.brand,.tools,.line{display:flex;align-items:center;gap:.85rem;flex-wrap:wrap}
+.top .wrap,.line{justify-content:space-between}
+.top .wrap{padding-block:1.125rem}
+.brand{font-size:1rem;letter-spacing:-.02em;font-weight:650}
+.mark{display:grid;grid-template-columns:repeat(3,5px);gap:3px;align-items:end;transform:skew(-18deg);margin-inline:.25rem}
+.mark i{display:block;background:#9ce2c3;block-size:.7rem}
+.mark i:nth-child(2){block-size:1.15rem}
+.mark i:last-child{block-size:1.55rem;background:var(--accent)}
+.eyebrow,.meta{font:650 .77rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.085em}
+.eyebrow{color:var(--green)}
+.meta{color:var(--muted);font-size:.72rem}
+.top .meta{color:#c0dad5}
+.skip{position:fixed;inset-block-start:1rem;inset-inline-start:1rem;padding:.75rem 1rem;background:var(--surface);z-index:20;transform:translateY(-200%)}
+.skip:focus{transform:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+:focus{scroll-margin-block:5rem}
+[tabindex="-1"]:focus{outline:none}
+main{padding-block:clamp(1.6rem,4vw,3.75rem) 4rem}
+main>*+*,.stack>*+*{margin-block-start:1.15rem}
+.airy>*+*{margin-block-start:1.65rem}
+.tight>*+*{margin-block-start:.48rem}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start;gap:clamp(1.75rem,5vw,5rem);padding-block:2rem}
+.intro h1{max-inline-size:14ch}
+.lede{font-size:1.125rem;max-inline-size:49ch;color:var(--secondary)}
+.panel,.box,fieldset{min-inline-size:0;padding:clamp(1.1rem,2.4vw,2rem);border-radius:1rem;border:1px solid var(--line);background:var(--surface)}
+.panel{border-block-start:5px solid var(--green);box-shadow:0 1rem 2rem #123a350a}
+.note{padding:1.125rem 1.25rem;border-inline-start:3px solid var(--green);background:var(--tint)}
+.warning{border-color:var(--alert);background:var(--warm)}
+.error{font-size:1rem;font-weight:600;color:var(--alert)}
+.subtle,small{color:var(--secondary)}
+small{font-size:.92rem}
+button,input,select,textarea{font:inherit;color:inherit;max-inline-size:100%}
+button,select,input:not([type=file]),textarea{min-block-size:2.85rem;border-radius:.52rem;background:white;border:1px solid var(--edge);padding:.55rem .8rem}
+button,input::file-selector-button{font:inherit;font-weight:650;cursor:pointer}
+button.primary,input::file-selector-button{background:var(--green);color:white;border:1px solid var(--green);border-radius:.52rem;padding:.74rem 1.05rem}
+button:hover,input::file-selector-button:hover{background:var(--tint);color:var(--ink)}
+.primary:hover{background:#004e3a;color:white}
+button.exit{color:var(--alert)}
+input[type=file]{display:block;inline-size:100%;padding:1rem;background:var(--paper);border:1px dashed var(--edge);border-radius:.55rem;cursor:pointer;overflow:hidden}
+input::file-selector-button{display:block;margin-block-end:.6rem}
+input[type=checkbox],input[type=radio]{appearance:auto;min-block-size:1.35rem;block-size:1.35rem;inline-size:1.35rem;flex:none;accent-color:var(--green);margin:0}
+input[type=checkbox]{border-radius:3px}
+label{display:block}
+.choice{display:flex;align-items:flex-start;gap:.7rem;padding-block:.52rem;cursor:pointer;min-block-size:2.75rem}
+.choice input{margin-block-start:.12em}
+label>span:first-child,legend,.heading{font-weight:650}
+legend{padding-inline:.3rem}
+textarea,select{inline-size:100%;margin-block-start:.4rem;font-family:var(--mono);font-size:1rem}
+textarea{resize:vertical;display:block;min-block-size:5rem;white-space:pre-wrap}
+label:has([type=checkbox]:checked),label:has([type=radio]:checked){color:var(--green)}
+.steps{padding:0;list-style:none;counter-reset:steps}
+.steps li{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:baseline;counter-increment:steps}
+.steps li::before{content:counter(steps,decimal-leading-zero);color:var(--green);font:650 .83rem var(--mono)}
+.role-id{font:650 .8rem var(--mono);color:var(--green)}
+.narrow{max-inline-size:46rem;margin-inline:auto}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;padding-block-start:1rem;border-block-start:1px solid var(--line)}
+.status{position:sticky;inset-block-start:0;z-index:5;background:var(--paper);padding-block:.55rem;border-block-end:1px solid var(--edge)}
+.status .tools{gap:.65rem}
+.status button{font-size:.94rem}
+.status .error:empty{display:none}
+dialog{color:var(--ink);background:var(--surface);padding:clamp(1.2rem,4vw,2rem);border:1px solid var(--line);border-radius:1rem;inline-size:min(46rem,95vw);max-block-size:85vh;overscroll-behavior:contain}
+dialog::backdrop{background:#0c2636a6}
+dialog [role=timer]{font:650 1rem var(--mono)}
+.status a{padding-block:.6rem}
+.status .clock{font:600 1.33rem var(--mono);color:var(--green)}
+.clock.urgent{color:var(--alert)}
+.code-grid{display:grid;gap:.75rem;grid-template-columns:repeat(auto-fit,minmax(min(13rem,100%),1fr))}
+.edit-grid{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.row-card{background:var(--surface);border:1px solid var(--line);padding:clamp(.9rem,2vw,1.6rem);border-radius:.75rem}
+.row-card:focus-within{border-color:var(--green)}
+.proposal{background:var(--soft);padding:.85rem 1rem;border-radius:.5rem}
+.rule{white-space:pre-wrap;line-height:1.6;max-inline-size:82ch}
+.pair{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);column-gap:.75rem;border-block-end:1px solid var(--line);padding-block:.42rem}
+.pair strong{font-size:.92rem;overflow-wrap:anywhere}
+.topline{background:var(--ink);color:white;padding:.8rem 1rem;border-radius:.5rem}
+.actions .choice{display:inline-flex;gap:.5rem;margin-inline-end:1rem}
+.actions{padding:.75rem 1rem}
+.row-card h2{font-size:1.6rem}
+.tag{background:var(--tint);color:#015438;border-radius:.3rem;font:650 .8rem var(--mono);padding:.35rem .55rem}
+.dim{font-family:var(--mono);font-size:.83rem;color:var(--muted)}
+footer{border-block-start:1px solid var(--line);padding-block:1.25rem;display:flex;gap:.8rem;flex-wrap:wrap;justify-content:space-between;color:var(--muted);font-size:.9rem}
+@media(max-width:46rem){
+  .intro,.edit-grid{grid-template-columns:minmax(0,1fr)}
+  .intro{padding-block:.35rem}
+  .tools{gap:.65rem}
+  .wrap{inline-size:calc(100% - 2rem)}
+  .top .wrap{padding-block:.8rem}
+  :focus,[id]{scroll-margin-block:10rem 3rem}
+  .status{gap:.4rem}
+  .status .controls{inline-size:100%;justify-content:space-between}
+}
+@media(max-height:34rem),(max-width:21rem){.status{position:static}}
+</style>
+</head>
+<body>
+<a class="skip" href="#session">Skip to session</a>
+<header class="top"><div class="wrap">
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> Verification Harness</div>
+  <span class="meta" id="mode">Participant kit · 01</span>
+</div></header>
+<main id="session" class="wrap" tabindex="-1">
+ <div class="intro" id="home">
+   <div class="airy">
+     <p class="eyebrow">Offline study · Test design</p>
+     <h1>Eight tests.<br>One behavior.</h1>
+     <p class="lede">Help us measure how people write, check and update tests. Each task gives you a short rule and eight examples.</p>
+     <ol class="steps">
+      <li>Open the file your coordinator gave you.</li>
+      <li>Read the consent details and try an untimed example.</li>
+      <li>Finish your tasks and save a single response file.</li>
+     </ol>
+   </div>
+   <section class="panel airy" aria-labelledby="filehead">
+     <div class="tight"><p class="eyebrow">Get started</p><h2 id="filehead">Open your packet</h2></div>
+     <p>Your timer starts only when you choose <strong>Start task</strong>. Keep this tab open throughout your session.</p>
+     <div class="tight"><label for="packet" class="heading">Participant file (JSON)</label>
+      <input type="file" accept="application/json,.json" id="packet" name="packet" aria-describedby="help">
+      <small id="help">Files stay in this browser. Nothing is sent automatically.</small>
+     </div>
+     <p id="problem" class="error" role="alert" hidden></p>
+     <div class="nav"><span>Exploring the kit?</span><button type="button" id="preview">Try an example</button></div>
+   </section>
+ </div>
+ <noscript>Open the file in a browser with JavaScript enabled to take part.</noscript>
+</main>
+<footer class="wrap"><span>Verification Harness · Participant kit v1</span><span>Local session · No account needed</span></footer>
+<script>
+'use strict';
+const main = document.getElementById('session');
+const mode = document.getElementById('mode');
+const home = document.getElementById('home');
+const input = document.getElementById('packet');
+const roles = {
+  author: ['Author', ['hand','assisted'], 720, 2],
+  reviewer: ['Reviewer', ['review'], 480, 7],
+  maintainer: ['Maintainer', ['M1','M2'], 480, 6]
+};
+const timing = {timer: null, origin: 0, last: 0};
+let packet = null, state = null, memoryOnly = false;
+const element = (name, cls = '', ...children) => {
+  const node = document.createElement(name);
+  if (cls) node.className = cls;
+  node.append(...children);
+  return node;
+};
+const box = (cls,...parts) => element('div', cls, ...parts);
+const para = (strings,cls) => element('p',cls,strings);
+const label = (words) => element('span','',words);
+const source = (s) => element('code','',JSON.stringify(s));
+const button = (title,action,cls='') => {
+  const node = element('button',cls,title);
+  node.type = 'button';
+  node.addEventListener('click',action);
+  return node;
+};
+function checkChoice(title,name,value,radio=false) {
+  const el = document.createElement('input');
+  el.type = radio ? 'radio' : 'checkbox';
+  el.name = name;
+  el.value = value;
+  return element('label','choice',el,label(title));
+}
+function radios(title,name,options) {
+  const field = element('fieldset','',element('legend','',title));
+  for (const [value,text] of options) field.append(checkChoice(text,name,value,true));
+  return field;
+}
+function selected(field) { return field.querySelector('input:checked')?.value; }
+function errorBox() {
+  const area = element('p','error');
+  area.setAttribute('role','alert');
+  area.hidden = true;
+  return area;
+}
+function complain(el,text,target) {
+  el.hidden = false;
+  el.textContent = text;
+  if (target) {
+    target.setAttribute('aria-invalid','true');
+    const clear = () => {
+      target.removeAttribute('aria-invalid');
+      el.hidden = true;
+    };
+    target.addEventListener('input',clear,{once:true});
+    target.focus();
+  } else {
+    el.tabIndex = -1;
+    el.focus();
+  }
+}
+function page(title,...children) {
+  const area = box('stack narrow',para(mode.textContent,'eyebrow'),element('h1','',title),...children);
+  if (area.querySelector('input')) main.replaceChildren(localForm(title,area));
+  else main.replaceChildren(area);
+  focusTop();
+}
+function localForm(title,...nodes) {
+  const form = element('form','stack',...nodes);
+  form.setAttribute('aria-label',title);
+  form.setAttribute('autocomplete','off');
+  form.method = 'post';
+  form.addEventListener('submit',e=>{
+    e.preventDefault();
+    const submitter = e.submitter || form.querySelector('button[type=submit]');
+    if (form.isConnected) submitter?.onLocalSubmit?.();
+  });
+  return form;
+}
+function send(title,action) {
+  const submit = element('button','primary',title);
+  submit.type = 'submit';
+  submit.onLocalSubmit = action;
+  return submit;
+}
+function focusTop() {
+  window.scrollTo(0,0);
+  const target = main.querySelector('h1') || main;
+  target.tabIndex = -1;
+  target.focus({preventScroll:true});
+}
+function nav(...children) {return box('nav',...children);}
+const isId = v => typeof v === 'string' && /^[0-9a-f]{32}$/.test(v);
+const distinct = a => new Set(a).size === a.length;
+const validText = (s,n) => typeof s === 'string' && [...s].length <= n && !/[\uD800-\uDFFF]/u.test(s);
+const keys = (x,list) => x && typeof x === 'object' && !Array.isArray(x) &&
+  Object.keys(x).sort().join(',') === list;
+const coordinate = r => r.x.join(',');
+function accept(p) {
+  if (!keys(p,'jobs,rehearsal,role,token,version') || p.version !== 1 || !isId(p.token) ||
+      typeof p.rehearsal !== 'boolean' || typeof p.role !== 'string' || !Object.hasOwn(roles,p.role)) return false;
+  const [,kinds,limit,max] = roles[p.role];
+  return Array.isArray(p.jobs) && p.jobs.length > 0 && p.jobs.length <= max &&
+    distinct(p.jobs.map(j=>j.id)) && p.jobs.every(job => {
+      if (!keys(job,'brief,id,kind,limit_s,rows,suggestions') || !isId(job.id) ||
+          !kinds.includes(job.kind) || job.limit_s !== limit) return false;
+      const b = job.brief;
+      if (!keys(b,'fields,rule,title') || !validText(b.rule,3000) || !b.rule.trim() ||
+          !validText(b.title,160) || !b.title.trim()) return false;
+      const fs = b.fields;
+      if (!Array.isArray(fs) || fs.length < 3 || fs.length > 4 ||
+          !distinct(fs.map(f=>f.name)) || !fs.every(f=>keys(f,'name,values') &&
+            validText(f.name,64) && f.name.trim() && Array.isArray(f.values) &&
+            f.values.length >= 4 && f.values.length <= 6 && distinct(f.values) &&
+            f.values.every(v=>validText(v,128)))) return false;
+      const {rows,suggestions} = job;
+      return fs.reduce((n,f)=>n*f.values.length,1) <= 625 && Array.isArray(rows) &&
+        rows.length === 8 && rows.every((r,i)=>r.slot === i+1) &&
+        Array.isArray(suggestions) && suggestions.length <= (job.kind === 'assisted' ? 3 : 0) &&
+        distinct(suggestions.map(r=>r.slot)) && [...rows,...suggestions].every(r =>
+          keys(r,'expect,slot,x') && Number.isInteger(r.slot) && r.slot >= 1 && r.slot <= 8 &&
+          validText(r.expect,256) && Array.isArray(r.x) && r.x.length === fs.length &&
+          r.x.every((v,i)=>Number.isInteger(v) && v >= 0 && v < fs[i].values.length)) &&
+          distinct([...rows,...suggestions].map(coordinate));
+    });
+}
+function storageKey(){return 'vh.pilot.1.'+packet.token;}
+function remember() {
+  if (!state || memoryOnly) return;
+  try { sessionStorage.setItem(storageKey(),JSON.stringify(state)); }
+  catch { memoryOnly = true; }
+}
+function reset() {
+  clearInterval(timing.timer);
+  if (packet) {
+    try { sessionStorage.removeItem(storageKey()); } catch {}
+  }
+  packet = null;
+  state = null;
+  memoryOnly = false;
+  mode.textContent = 'Participant kit · 01';
+  input.value = '';
+  input.removeAttribute('aria-invalid');
+  home.querySelector('#problem').hidden = true;
+  main.replaceChildren(home);
+  focusTop();
+}
+function leave() {
+  if (!state || confirm('Withdraw and clear this session from this tab? This cannot be undone. Any files you already saved will remain on your device.')) reset();
+}
+const quit = () => button('Withdraw',leave,'exit');
+const current = () => packet.jobs[state.jobs.length];
+input.addEventListener('change', async () => {
+  const file = input.files?.[0];
+  if (!file) return;
+  const error = document.getElementById('problem');
+  error.hidden = true;
+  try {
+    if (file.size > 1048576) throw Error();
+    const raw = new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer());
+    const parsed = JSON.parse(raw);
+    if (input.files?.[0] !== file || !home.isConnected) return;
+    // Coordinator exports compact JSON. A re-encoding mismatch catches duplicate keys.
+    if (JSON.stringify(parsed) !== raw.trim() || !accept(parsed)) throw Error();
+    packet = parsed;
+  } catch {
+    input.value = '';
+    complain(error,'Choose the original participant JSON file, up to 1 MB. Ask the coordinator for a new copy if the file still does not open.',input);
+    return;
+  }
+  mode.textContent = (packet.rehearsal ? 'Rehearsal' : 'Study') + ' · ' + roles[packet.role][0];
+  let previous;
+  try {
+    previous = sessionStorage.getItem(storageKey());
+    const probe = storageKey()+'.probe';
+    sessionStorage.setItem(probe,'1');
+    sessionStorage.removeItem(probe);
+  } catch { memoryOnly = true; }
+  if (!previous) return consent();
+  try {
+    state = JSON.parse(previous);
+    if (state.ids !== packet.jobs.map(j=>j.id).join() || !Array.isArray(state.jobs)) throw Error();
+    if (state.running) return recover();
+    if (state.pending) return survey();
+    ready();
+  } catch {
+    page('Cannot resume',para('This tab holds an incompatible session. Contact the coordinator before starting again.'));
+  }
+});
+function consent() {
+  const [role,,limit] = roles[packet.role];
+  const agree = checkChoice('I freely agree to take part and understand how my data will be used.','consent','yes');
+  const eligible = checkChoice('I am an adult with test-writing experience. I have not seen these tasks, solutions or assignments and will work independently.','eligible','yes');
+  const error = errorBox();
+  function next() {
+    if (!agree.firstChild.checked) return complain(error,'Consent is optional. To continue, confirm your choice.',agree.firstChild);
+    if (!eligible.firstChild.checked) return complain(error,'Confirm eligibility or leave the session.',eligible.firstChild);
+    practice(false);
+  }
+  page('Before you start',
+    para(role+' · '+packet.jobs.length+' tasks · Up to '+(limit/60)+' minutes per task','lede'),
+    para(packet.rehearsal ? 'Rehearsal only. The examples are synthetic and responses are for practice.' :
+      'This study compares ways of writing, checking and maintaining software tests. You may see suggestions that contain mistakes.','note'),
+    box('tight',element('h2','','Your choice'),
+      para('Taking part is voluntary. Skip a task or withdraw at any point without penalty. Time limits may cause fatigue. Take breaks between tasks. Ask the coordinator about access needs, privacy and retention before agreeing.'),
+      para('Use only this page. Work alone, without outside tools, websites or AI. Please keep assignments private.')),
+    box('tight',element('h2','','Data you control'),
+      para('The response records an anonymous code, consent, answers, task timestamps, tab interruptions, workload and familiarity. It asks for no name. Timestamps could still identify someone. Only the coordinator should see the file. Share it privately if you choose to participate.'),
+      para('If you author tests, the coordinator will share your test inputs and exact expected strings, in a different order, with one reviewer and two maintainers. They will not see your code, timings or survey. Never include personal or confidential information in an answer.'),
+      para(memoryOnly ? 'This browser cannot save progress. Keep the tab open until you save your file.' :
+        'This tab stores progress temporarily so a reload cannot restart a timed task. Withdraw to erase this tab’s copy. Delete downloaded files separately. After sharing, ask the coordinator about withdrawal using your code.')),
+    box('box',agree,eligible,error),
+    nav(button('Leave session',reset),send('Continue to practice',next)));
+}
+document.getElementById('preview').addEventListener('click',()=>{
+  mode.textContent = 'Preview · Untimed';
+  practice(true);
+});
+function practice(preview) {
+  const role = packet?.role;
+  const question = role === 'maintainer'
+    ? ['Prefix the old expectation "H-9" with REVIEW: without a space. Which output preserves the rest?', ['"H-9"','"REVIEW:H-9"','"REVIEW: H-9"']]
+    : role === 'reviewer'
+      ? ['Which expected result is wrong for inputs "H" and "9"?', ['"H-9"','"H9"']]
+      : ['Which output should a test expect for inputs "H" and "9"?', ['"9-H"','"H-9"','"H9"']];
+  const choices = radios(question[0],'practice',question[1].map((v,i)=>[String(i),v]));
+  const error = errorBox();
+  const complete = () => {
+    if (selected(choices) !== '1') {
+      return complain(error,role === 'maintainer' ? 'The prefix touches the H directly. Try again.' :
+        'The rule puts a single hyphen between H and 9. Check the order and punctuation.',choices.querySelector('input:checked') || choices.querySelector('input'));
+    }
+    if (preview) return page('That’s right.',para('The hyphen belongs between the two values. In a session, you would now see instructions for your first timed task. This example recorded nothing.'),button('Back to start',reset,'primary'));
+    state = {ids:packet.jobs.map(j=>j.id).join(),jobs:[],pending:null,running:null};
+    remember();
+    ready('Practice complete. Your first task is ready.');
+  };
+  page('Try one example',
+    para('Practice · Unlimited attempts · No timer','tag'),
+    box('box tight',element('h2','','Bin labels'),para('Join the letter and number with one hyphen. The letter comes first.'),
+        para('Values appear as JSON strings. Quotation marks show where a value starts and ends. Spaces and punctuation inside the quotes count.')),
+    choices,error,nav(button(preview ? 'Back to start' : 'Leave session',reset),send('Check answer',complete)));
+}
+const objective = 'Design eight distinct checks to expose mistakes a developer might make. Decide on every test. You may keep all eight or replace up to three inputs. Each replacement must be outside the whole starter and have an exact expected result.';
+const guidance = {
+  hand: ['Write tests',objective],
+  assisted: ['Write tests with suggestions',objective+' For each suggestion, adopt it, revise it or reject it. Suggestions can be wrong.'],
+  review: ['Check assertions','Read the rule. Flag every row whose expected result is wrong. If all eight are right, choose “No incorrect results”.'],
+  M1: ['Move to the new schema','The new interface reverses both field order and the order of options in each field. Select the same literal values for each original field name. Copy each original expectation exactly, including any old error.'],
+  M2: ['Update the output format','Keep every input. Add REVIEW: to the front of the old expectation, with no space, only when the first field originally used option 0. Preserve all other text, even old errors.']
+};
+function progress() {return 'Task '+(state.jobs.length+1)+' of '+packet.jobs.length;}
+function ready(message) {
+  if (!current()) return finish(message);
+  const {kind,limit_s} = current();
+  const [title,instructions] = guidance[kind];
+  page(title,para(message || 'You can take a break here.','note'),
+    para(progress()+' · '+(limit_s/60)+' minutes','lede'),
+    box('box stack',para(instructions),para('The clock keeps running if you leave this tab. We record tab interruptions. Reloading ends the current task. Timed-out or skipped tasks return no work. A short untimed survey follows each submission.')),
+    memoryOnly ? para('Storage unavailable. Do not reload or close this page.','note warning') : para('Start only when you are ready. You cannot reopen a submitted task.','subtle'),
+    nav(quit(),button('Start task',begin,'primary')));
+}
+function elapsed() {
+  return Math.max(timing.last,Math.round(performance.now()-timing.origin),Date.now()-state.running.start,1);
+}
+function recover() {
+  const wall = Date.now()-state.running.start;
+  state.running.hides++;
+  conclude(null,wall >= current().limit_s*1000 ? 'timeout' : 'interrupted',Math.max(0,wall));
+}
+function conclude(data,status,ms) {
+  if (!state?.running) return;
+  clearInterval(timing.timer);
+  main.querySelector('dialog[open]')?.close();
+  const job = current(), limit = job.limit_s*1000, run = state.running;
+  if (ms >= limit) status = 'timeout';
+  const duration = Math.min(ms,limit);
+  const record = {
+    id:job.id,status,started_ms:run.start,ended_ms:run.start + duration,
+    elapsed_ms:duration,interruptions:run.hides,workload:null,recognized:null,guess:null,
+    rows:[],actions:[],flags:[]
+  };
+  state.running = null;
+  if (status === 'submitted') {
+    state.pending = Object.assign(record,data);
+    remember();
+    survey();
+  } else {
+    state.jobs.push(record);
+    remember();
+    ready((status === 'timeout' ? 'Time ended.' : 'Task interrupted.')+' The unfinished task was recorded without answers.');
+  }
+}
+function tick(clock,alert,copy) {
+  if (!state?.running) return;
+  const ms = timing.last = elapsed();
+  const seconds = Math.ceil((current().limit_s*1000-ms)/1000);
+  if (seconds <= 0) return conclude(null,'timeout',ms);
+  const display = Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+  if (display !== clock.textContent) {
+    clock.textContent = display;
+    copy.textContent = display+' left';
+  }
+  if (seconds <= 60 && !clock.classList.contains('urgent')) {
+    clock.classList.add('urgent');
+    alert.textContent = 'One minute or less remains.';
+  }
+}
+document.addEventListener('visibilitychange',()=>{
+  if (document.hidden && state?.running) {
+    state.running.hides++;
+    remember();
+  }
+});
+window.addEventListener('pageshow', e=>{
+  if (e.persisted && state?.running) recover();
+});
+function readOnly(row,fields,title) {
+  const group = box('tight',element('strong','',title));
+  fields.forEach((f,i)=>{
+    const number = row.x[i];
+    group.append(box('pair',element('strong','',f.name+' ['+number+']'),source(f.values[number])));
+  });
+  group.append(box('pair',element('strong','','Expected'),source(row.expect)));
+  return group;
+}
+function editor(fields,slot,sourceRow,maximum) {
+  const view = box('stack');
+  const grid = box('code-grid');
+  const selects = fields.map((field,i)=>{
+    const select = document.createElement('select');
+    select.name = 'slot'+slot+'field'+i;
+    if (sourceRow.x[i] >= field.values.length) {
+      const placeholder = element('option','','Choose a value');
+      placeholder.value = '';
+      select.append(placeholder);
+    }
+    for (const [n,value] of field.values.entries()) {
+      const option = element('option','',n+' · '+JSON.stringify(value));
+      option.value = String(n);
+      select.append(option);
+    }
+    select.value = sourceRow.x[i] < field.values.length ? String(sourceRow.x[i]) : '';
+    grid.append(element('label','',label(field.name),select));
+    return select;
+  });
+  const expect = document.createElement('textarea');
+  expect.value = JSON.stringify(sourceRow.expect);
+  expect.name = 'expected'+slot;
+  expect.spellcheck = false;
+  expect.autocapitalize = 'off';
+  expect.autocomplete = 'off';
+  expect.setAttribute('autocorrect','off');
+  view.append(grid,element('label','',label('Expected result · JSON string'),expect));
+  function read() {
+    const missing = selects.find(s=>s.value === '');
+    if (missing) return {message:'Choose a value in each field.',target:missing};
+    let value;
+    try { value = JSON.parse(expect.value); } catch {}
+    if (!validText(value,maximum)) return {message:'Use one JSON string in double quotes, up to '+maximum+' characters.',target:expect};
+    return {row:{slot,x:selects.map(s=>Number(s.value)),expect:value},target:selects[0]};
+  }
+  return {view,read};
+}
+function rowCard(job,old,fields) {
+  const {slot} = old;
+  const original = job.brief.fields;
+  const view = element('section','row-card stack',element('h2','','Test '+slot));
+  if (job.kind === 'review') {
+    const choice = checkChoice('Flag test '+slot+' as incorrect','flag',String(slot));
+    view.append(readOnly(old,original,'Submitted test'),choice);
+    return {view,read:()=>({flag:choice.firstChild.checked})};
+  }
+  if (job.kind === 'M1' || job.kind === 'M2') {
+    const form = editor(fields,slot,old,263);
+    const inputs = box('tight',element('strong','','New test'),form.view);
+    view.append(box('edit-grid',readOnly(old,original,'Original test'),inputs));
+    return {view,read:form.read};
+  }
+  const suggestion = job.suggestions.find(r=>r.slot === slot);
+  const pairs = box('edit-grid',readOnly(old,original,'Starter'));
+  if (suggestion) pairs.append(box('proposal',readOnly(suggestion,original,'Suggestion')));
+  const choices = suggestion ?
+    [['reject','Reject and keep starter'],['adopt','Adopt suggestion'],['revise','Revise suggestion']] :
+    [['keep','Keep starter'],['manual','Write replacement']];
+  const action = radios('Decision for test '+slot,'decision'+slot,choices);
+  action.className = 'actions';
+  const form = editor(fields,slot,suggestion || old,256);
+  form.view.hidden = true;
+  action.addEventListener('change',()=>{
+    form.view.hidden = !['manual','revise'].includes(selected(action));
+  });
+  view.append(pairs,action,form.view);
+  function read() {
+    const decision = selected(action);
+    const target = action.querySelector('input:checked') || action.querySelector('input');
+    if (!decision) return {message:'Choose what to do with this test.',target};
+    if (['keep','reject','adopt'].includes(decision))
+      return {row:decision === 'adopt' ? suggestion : old,action:decision,target};
+    const draft = form.read();
+    if (draft.message) return draft;
+    if (job.rows.some(r=>coordinate(r) === coordinate(draft.row)))
+      return {message:'Replace the input with a new combination, or keep the starter.',target:draft.target};
+    if (suggestion && coordinate(suggestion) === coordinate(draft.row) && draft.row.expect === suggestion.expect)
+      return {message:'This matches the suggestion. Choose Adopt or change the test.',target};
+    return {...draft,action:decision};
+  }
+  return {view,read};
+}
+function begin() {
+  if (state.running) return;
+  const job = current(), {kind,brief} = job;
+  const [title,instructions] = guidance[kind];
+  const clock = element('span','clock');
+  clock.setAttribute('role','timer');
+  clock.setAttribute('aria-label','Time left');
+  const alert = element('span','error');
+  alert.setAttribute('role','status');
+  const copy = element('span','');
+  copy.setAttribute('role','timer');
+  const close = element('button','primary','Back to tests');
+  close.type = 'submit';
+  const dismiss = element('form','',close);
+  dismiss.method = 'dialog';
+  const heading = element('h2','','Task rule');
+  heading.id = 'task-rule';
+  const dialog = element('dialog','stack',box('line',heading,copy),para(brief.rule,'rule'),
+     para(instructions,'note'),dismiss);
+  dialog.setAttribute('aria-labelledby',heading.id);
+  dialog.setAttribute('closedby','any');
+  const summary = element('span','dim');
+  const go = element('a','','Go to finish');
+  go.href = '#submission';
+  const controls = box('tools controls',button('Show rule',()=>dialog.showModal()),summary,go);
+  const bar = box('line status',element('strong','',progress()),alert,box('tools',label('Time left'),clock),controls);
+  const rule = box('panel stack',para(title,'eyebrow'),element('h1','',brief.title),
+    para(instructions,'note'),element('h2','','Rule'),para(brief.rule,'rule'));
+  const fields = kind === 'M1' ? [...brief.fields].reverse().map(f=>({name:f.name,values:[...f.values].reverse()})) : brief.fields;
+  rule.id = 'rule';
+  rule.tabIndex = -1;
+  rule.append(para('Bracketed numbers are option positions starting at 0. A quoted value is a JSON string. Preserve exact case, spaces and punctuation.','subtle'));
+  for (const field of brief.fields) {
+    const line = box('tight',element('strong','',field.name));
+    line.append(box('tools',...field.values.map((v,i)=>element('code','','['+i+'] '+JSON.stringify(v)))));
+    rule.append(line);
+  }
+  const cards = job.rows.map(row=>rowCard(job,row,fields));
+  const clear = checkChoice('No incorrect results','clear','yes');
+  clear.hidden = kind !== 'review';
+  const error = errorBox();
+  const submission = box('box stack',clear,error);
+  submission.id = 'submission';
+  submission.tabIndex = -1;
+  const jump = element('a','','Read rule again');
+  jump.href = '#rule';
+  function feedback(i,message,target) {
+    const here = errorBox();
+    cards[i].view.append(here);
+    complain(here,'Test '+(i+1)+'. '+message,target);
+    target.scrollIntoView({block:'center'});
+    // Keep the explanation next to the control on a narrow screen.
+    const container = target.closest('label');
+    if (container) container.after(here);
+  }
+  function submit() {
+    if (!state.running) return;
+    const ms = elapsed();
+    if (ms >= job.limit_s*1000) return conclude(null,'timeout',ms);
+    for (const msg of main.querySelectorAll('.row-card .error')) msg.remove();
+    for (const bad of main.querySelectorAll('[aria-invalid]')) bad.removeAttribute('aria-invalid');
+    const data = {flags:[],rows:[],actions:[]};
+    let count = 0;
+    const seen = new Set();
+    for (const [i,card] of cards.entries()) {
+      const {row,action,flag,message,target} = card.read();
+      if (message) return feedback(i,message,target);
+      if (flag) data.flags.push(i+1);
+      if (row) {
+        if (seen.has(coordinate(row))) return feedback(i,'This input repeats an earlier row. Choose a different combination.',target);
+        seen.add(coordinate(row));
+        data.rows.push(row);
+      }
+      if (action) {
+        if (!['keep','reject'].includes(action) && ++count > 3)
+          return feedback(i,'You can replace up to three tests. Keep one more starter.',target);
+        data.actions.push(action);
+      }
+    }
+    if (kind === 'review' && (data.flags.length > 0) === clear.firstChild.checked)
+      return complain(error,'Flag the incorrect tests or confirm there are none. Choose only one of these options.',clear.firstChild);
+    conclude(data,'submitted',ms);
+  }
+  function skip() {
+    if (state.running && confirm('Skip this task and record an interruption? You will lose this task’s answers.')) conclude(null,'interrupted',elapsed());
+  }
+  submission.append(nav(jump,box('tools',quit(),button('Skip task',skip),send('Submit task',submit))));
+  // Account for throttled timers using elapsed time, including background periods.
+  const previous = state.jobs.at(-1)?.ended_ms || 0;
+  if (Date.now() < previous) {
+    return ready('Your system time moved backwards. Ask your coordinator before resuming.');
+  }
+  timing.origin = performance.now();
+  timing.last = 0;
+  state.running = {start:Date.now(),hides:0};
+  remember();
+  const task = localForm(title,rule,...cards.map(c=>c.view),submission);
+  const update = () => {
+    if (packet.role === 'author') {
+      const changed = task.querySelectorAll('input:is([value=adopt],[value=revise],[value=manual]):checked').length;
+      summary.textContent = changed+' / 3 changes';
+    } else if (packet.role === 'reviewer') {
+      summary.textContent = task.querySelectorAll('input[name=flag]:checked').length+' flagged';
+    } else summary.hidden = true;
+  };
+  task.addEventListener('change',update);
+  update();
+  main.replaceChildren(bar,task,dialog);
+  tick(clock,alert,copy);
+  timing.timer = setInterval(()=>tick(clock,alert,copy),250);
+  focusTop();
+}
+function survey() {
+  const workload = radios('How much mental effort did the task take?','workload',
+    [1,2,3,4,5,6,7].map(i=>[String(i),i === 1 ? '1 · Very low' : i === 7 ? '7 · Very high' : String(i)]));
+  workload.className = 'actions';
+  const recognized = radios('Did you recognize the underlying project or correction?','recognized',[['yes','Yes'],['no','No']]);
+  const guess = radios('Who do you think created this suite?','guess',[
+    ['hand','A person working alone'],['assisted','A person given AI suggestions'],
+    ['optimizer','A conventional optimizer'],['unsure','Unsure']
+  ]);
+  guess.hidden = packet.role === 'author';
+  const error = errorBox();
+  function next() {
+    for (const group of [workload,recognized,guess]) {
+      if (!group.hidden && !selected(group)) return complain(error,'Please choose one answer in each group.',group.querySelector('input'));
+    }
+    state.jobs.push({...state.pending,workload:Number(selected(workload)),recognized:selected(recognized)==='yes',
+      guess:guess.hidden ? null : selected(guess)});
+    state.pending = null;
+    remember();
+    ready();
+  }
+  page('How did that go?',para(progress()+' · Clock stopped · Answers locked','tag'),
+    workload,recognized,guess,error,nav(quit(),send('Save survey',next)));
+}
+function finish(message) {
+  const counts = ['submitted','timeout','interrupted'].map(s=>state.jobs.filter(r=>r.status===s).length);
+  const name = packet.token+'.json';
+  const status = para('');
+  status.setAttribute('role','status');
+  const save = button('Save response file',()=>{
+    const response = {version:1,token:packet.token,consent:true,eligible:true,practice_passed:true,jobs:state.jobs};
+    const url = URL.createObjectURL(new Blob([JSON.stringify(response)],{type:'application/json'}));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = name;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),60000);
+    status.textContent = 'Check your Downloads folder before clearing this tab. You can save again if needed.';
+  },'primary');
+  const erase = button('Clear this tab',()=>{
+    if (confirm('Clear this tab’s copy of your answers? Make sure you saved your file first.')) reset();
+  });
+  page('Session complete',
+    para(message || 'Thank you for taking part. Nothing has been sent.','note'),
+    para(counts[0]+' submitted · '+counts[1]+' timed out · '+counts[2]+' interrupted','lede'),
+    box('panel stack',element('h2','','Save your work'),para('Save the response in a different folder from your input packet. Keep the original filename.'),
+      element('code','',name),para(packet.rehearsal ? 'Keep rehearsal files separate from study data.' :
+        'Return this file privately to your coordinator. Do not upload it to a public repository.'),
+      nav(erase,save),status),
+    para('To withdraw before sharing, clear this tab and delete any downloaded response files.','subtle'));
+}
+</script>
+</body>
+</html>
