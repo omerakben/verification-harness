@@ -62,7 +62,14 @@ python3 -I -B audit/rerun.py --output .local/author-audit
 python3 -I -B audit/jobs.py --rows .local/author-audit/row-reconstruction.json --check-inputs
 ```
 
-Once the final manifest is available, pass `--jobs --anchor "$ANCHOR"` to `audit/rerun.py`, using the published SHA-256 of `locks/evidence.json` from a trusted copy. Use a **different** fresh output folder. The wrapper verifies receipt bytes, replay hashes, the submission manifest and the published job ledger against that anchor. It hashes the independent report before opening the publisher's grades. It then compares all 540 ordered results field by field, including exact measured durations. Run the main `verify check` separately for complete manifest membership and the independent reference rules.
+The independent recount agreed on all 540 jobs, including exact durations. The reconstruction prepared before reading these replies and its public edition produced the same report bytes. This checks a single collection. The independently generated `downstream.json` has SHA-256 `2f3e4cf33d07494ed93bcfc86407948d086abc9d4a8af15733c2eb79c2773209`.
+
+```sh
+ANCHOR=cde9fde9ac41e108a6b9752437123ce4a3c62fb65c19992353df9b02c76453f9
+python3 -I -B audit/rerun.py --jobs --anchor "$ANCHOR" --output .local/review-audit
+```
+
+For another check, pass `--jobs --anchor "$ANCHOR"` to `audit/rerun.py`, using the published SHA-256 of `locks/evidence.json` from a trusted copy. Use a **different** fresh output folder. The wrapper verifies receipt bytes, replay hashes, the submission manifest and the published job ledger against that anchor. It hashes the independent report before opening the publisher's grades. It then compares all 540 ordered results field by field, including exact measured durations. Run the main `verify check` separately for complete manifest membership and the independent reference rules.
 
 The standalone [job auditor](jobs.py) never imports the study harness. It separately reconstructs masked requests, faulty controls, response grades, exact slot identities, errors and timing totals. Its JSON includes the row numbers behind each count. It assumes the archived outputs as truth. A and D reuse their designated jobs. To count physical calls once, use the ordinary group and add the separate faulty starters only for review. Durations add machine time across calls. No-op is untimed.
 

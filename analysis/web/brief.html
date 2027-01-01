@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>What did eight tests catch? · Verification Harness · Study 03</title>
+<style>
+@page{size:letter;margin:0}
+:root{
+  --ink:#102e37;--green:#006348;--light:#e1f2e9;--orange:#f6a74d;--cream:#fff0dc;
+  --paper:#fffefa;--line:#c6d1cb;--soft:#4a6266;--mono:'Menlo','Consolas',monospace;
+  --serif:'Georgia','Times New Roman',serif;
+  font:11pt/1.43 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  color:var(--ink);background:#e7ebe5;font-variant-numeric:tabular-nums
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+article{
+  inline-size:8.5in;block-size:11in;background:var(--paper);
+  margin-inline:auto;padding:.45in .6in .4in;display:grid;grid-template-rows:auto 1fr auto;
+  gap:.21in;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact
+}
+article:last-child{break-after:auto}
+article>div{min-block-size:0}
+header,footer,.line,.wordmark{display:flex;align-items:center;justify-content:space-between;gap:9pt}
+header,footer,.over{font:650 8pt/1.4 var(--mono);text-transform:uppercase;letter-spacing:.07em}
+header{border-block-end:1.5pt solid var(--ink);padding-block-end:10pt}
+.wordmark{font:650 11pt/1.35 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:-.015em;text-transform:none}
+.logo{display:flex;gap:2pt;align-items:end;transform:skew(-18deg);margin-inline-start:2pt}
+.logo i{background:var(--green);inline-size:4pt;block-size:6pt}
+.logo i:nth-child(2){block-size:10pt}
+.logo i:last-child{block-size:14pt;background:var(--orange)}
+footer{font-size:7.6pt;color:var(--soft);border-block-start:1px solid var(--line);padding-block-start:9pt}
+a{text-decoration:underline;text-underline-offset:.13em;color:var(--green)}
+.over{color:var(--green);margin-block-end:6pt}
+h1,h2{line-height:1.04;font-weight:400;font-family:var(--serif);letter-spacing:-.04em;margin-block-end:10pt}
+h1{font-size:40pt}
+h2{font-size:28pt}
+h3{font-size:12.5pt;font-weight:650;line-height:1.2;margin-block:15pt 5pt;letter-spacing:-.015em}
+.lede{font-size:13.25pt;line-height:1.36;letter-spacing:-.016em}
+p+p{margin-block-start:7pt}
+.scores{background:var(--ink);color:white;display:grid;grid-template-columns:1fr 1fr 1fr;padding:15pt 18pt;margin-block:17pt}
+.scores>div{display:grid;gap:3pt}
+.scores>div+div{padding-inline-start:16pt;border-inline-start:1px solid #668184}
+.scores span{display:block;color:#d5ede4;font-size:10pt}
+.scores b{font:400 29pt/1.2 var(--serif);letter-spacing:-.035em}
+.scores>div:first-child b{color:#9ce2c3}
+.scores>div:last-child b{color:#ffc57c}
+.keys{font-size:9.4pt}
+.keys span{display:flex;align-items:center;gap:.35em}
+.keys i{inline-size:6pt;block-size:6pt}
+.group{display:flex;gap:2.3pt;block-size:12pt;margin-block-end:7pt}
+.group i{flex:1}
+.both{background:var(--ink)}
+.first{background:var(--green)}
+.second{background:var(--orange)}
+.none{background:#c3cfcb}
+details,table{break-inside:avoid}
+table{inline-size:100%;border-spacing:0;text-align:end;font-size:9.5pt}
+caption{text-align:start;padding-block-start:4pt;font-weight:650;margin-block-end:5pt}
+td,th{padding:4pt 5pt;border-block-end:.6pt solid var(--line);white-space:nowrap}
+th{text-align:inherit;font-weight:650}
+thead th{background:#eff2ed;color:#364f53;font-size:8.8pt;border-block-start:1px solid var(--line)}
+th:first-child,td:first-child{text-align:start}
+.ledger td,.ledger th{padding-block:1.85pt;line-height:1.35}
+.ledger td:nth-child(2),.ledger th:nth-child(2){text-align:start}
+.ledger .gain,.green{background:var(--light)}
+.ledger .loss,.orange{background:var(--cream)}
+.ledger td:nth-child(2){letter-spacing:-.005em}
+#review td,#review th,#repair td,#repair th{font-size:9pt;padding-block:1.75pt;line-height:1.31}
+.note{font-size:9.3pt;line-height:1.42;color:var(--soft);margin-block-start:7pt}
+.mini{font-size:10pt;line-height:1.4}
+.box{padding:12pt 14pt;border-inline-start:3pt solid var(--orange);background:#f5f4eb;margin-block:14pt}
+.box h3,.double h3{margin-block-start:0}
+#controls{padding-block:8pt;margin-block:9pt}
+article:first-child .mini,article:first-child .note{line-height:1.35}
+article:nth-of-type(3) h3{margin-block-start:10pt}
+article:nth-of-type(3) #controls h3{margin-block-start:0}
+.double{display:grid;grid-template-columns:1fr 1fr;gap:18pt;margin-block-start:15pt}
+.pair{padding:10pt 11pt}
+.pair b{display:block;margin-block-end:.3em}
+.pair code{font:9.7pt/1.5 var(--mono);white-space:pre}
+.rowset{display:grid;grid-template-columns:1fr 1fr;gap:9pt;margin-block:10pt 0}
+.checks{margin-block:11pt}
+.checks>div{display:grid;align-items:center;grid-template-columns:85pt 1fr 48pt;gap:8pt;font-size:9.75pt;margin-block:4pt}
+.checks>div>span{display:block;block-size:9pt;background:#e2e9e3}
+.checks i{display:block;background:var(--green);block-size:100%}
+.checks b{text-align:end}
+.pill{color:var(--green);font-weight:650}
+.hold{color:#843a0c;font-weight:650}
+.digest{font:8.35pt/1.45 var(--mono);display:block;margin-block-start:7pt}
+.list{display:grid;gap:11pt;margin-block:15pt}
+.item{display:grid;grid-template-columns:22pt 1fr;gap:10pt}
+.item>span{font:400 18pt/1 var(--serif);color:var(--green)}
+.item p{margin:0}
+@media screen{article{margin-block:15pt}}
+</style>
+</head>
+<body>
+<article>
+@@HEAD@@
+<div>
+  <p class="over">01 &nbsp; / &nbsp; Research decision</p>
+  <h1>What did eight tests catch?</h1>
+  <p class="lede">AI edits found four historical bugs an optimizer missed. One edit also deleted the only check that caught a reserved room appearing open.</p>
+  <div class="scores">
+    <div><span>AI edits</span><b>14 / 18</b></div>
+    <div><span>Optimizer</span><b>11 / 18</b></div>
+    <div><span>Net detections</span><b>+3</b></div>
+  </div>
+  <div class="group" aria-hidden="true">@@STRIP@@</div>
+  <div class="keys line">
+    <span><i class="both"></i>10 found by both</span><span><i class="first"></i>4 AI only</span>
+    <span><i class="second"></i>1 optimizer only</span><span><i class="none"></i>3 missed by both</span>
+  </div>
+  <div class="box">
+    <h3>Keep the original tests. Pilot additions separately.</h3>
+    <p>The gain was 16.7 percentage points. The paired 95% interval ran from −5.6 to +38.9 points. The trial missed three requirements for adoption. It needed four net gains, a two-sided p below .05 and no loss on higher-impact cases. The exact paired p was .375.</p>
+  </div>
+  <h3>How a correct assertion lost a real bug</h3>
+  <p>A room in the fictional task starts with holds from club C and staff S. Cancelling A does nothing. Cancelling C should leave the staff hold in place. An old version of <a href="@@REPO@@/blob/main/study/cases/t02/history.md">just-is-empty</a> overlooked the symbol used for staff. The optimizer retained the revealing test. The AI replaced it.</p>
+  <div class="rowset">
+    <div class="pair orange"><b>Original slot 8 · catches the bug</b><code>CS  →  cancel A  →  cancel C<br>old  open    fixed  reserved</code></div>
+    <div class="pair green"><b>Replacement · misses the bug</b><code>AS  →  cancel A  →  cancel S<br>old  open    fixed  open</code></div>
+  </div>
+  <h3>The comparison</h3>
+  <p>Both methods received eight starter tests and could replace three per project. The AI authors and the optimizer each delivered 144 correct assertions. AI changed 52 slots and the optimizer changed 28. Every selected input was checked against the same captured executions.</p>
+  <p class="note">The 18 projects each contributed one documented functional correction. The impact rating belongs to the scenario. No real room booking or live production system was tested. All authors and reviewers were software. Human time remains unmeasured.</p>
+</div>
+@@FOOT1@@
+</article>
+<article>
+@@HEAD@@
+<div>
+  <p class="over">02 &nbsp; / &nbsp; Paired evidence</p>
+  <h2>Five projects separated the methods</h2>
+  <p class="mini">Each link leads to the project history. A hit required a repeatable mismatch before the fix and agreement afterward. The draft column is a separate comparison.</p>
+  <table class="ledger">
+    <caption>Results by project · changed inputs out of 3,054 total</caption>
+    <thead><tr><th scope="col">Project</th><th scope="col">Impact</th><th scope="col">Changed</th><th scope="col">AI edit</th><th scope="col">Optimizer</th><th scope="col">AI draft</th></tr></thead>
+    <tbody>@@PROJECTS@@</tbody>
+  </table>
+  <p class="note">Green marks AI gains and orange marks the loss. Higher impact means a possible wrong decision, count or data loss.</p>
+  <div class="double">
+    <div><h3>More conventional checks</h3>
+      <div class="checks">@@CURVE@@</div>
+      <p class="note">Full Microsoft PICT covers also reached 18, with 499 checks. Prioritizing eight per project caught 11.</p>
+    </div>
+    <div><h3>Why the draft score needs caution</h3>
+      <p class="mini">With freedom to write all eight tests, Claude and Codex each found 17. Their misses differed. The preassigned split caught all 18. Of 8,000 balanced allocations of the same answers, 2,000 yield that result.</p>
+      <p class="mini">One reader given only the briefs found nine with one guess per task. Unusual options could give clues.</p>
+    </div>
+  </div>
+</div>
+@@FOOT2@@
+</article>
+<article>
+@@HEAD@@
+<div>
+  <p class="over">03 &nbsp; / &nbsp; Machine work</p>
+  <h2>What happened after authoring?</h2>
+  <p class="mini">Model clients took 207.04 seconds for 18 assigned edits. Optimization took 0.53 seconds after starter selection. Reference engineering was untimed. The methods had different resource requirements.</p>
+  <h3>Reviewing correct tests</h3>
+  <p class="mini">A local Qwen3.8 27B model either reviewed the assertions directly or recomputed the answers without seeing them. All 18 suites in each group deserved acceptance.</p>
+  <table id="review">
+    <caption>18 jobs per row · time summed within each row</caption>
+    <thead><tr><th scope="col">Review method</th><th scope="col">Accepted</th><th scope="col">Rejected</th><th scope="col">Invalid</th><th scope="col">Good rows flagged</th><th scope="col">Time</th></tr></thead>
+    <tbody>@@REVIEW@@</tbody>
+  </table>
+  <div class="box mini" id="controls">
+    <h3>Could it identify an actual error?</h3>
+    <p>Of 18 planted mistakes, direct review caught @@DIRECT@@ but flagged 66 correct rows too. Recomputing caught @@RECOMPUTE@@ with 76 extra flags. Direct review isolated the error in @@EXACT1@@ suite and recomputation in @@EXACT2@@. The direct rule check scored @@RULE@@ exact.</p>
+  </div>
+  <h3>Maintaining the same tests under two independent changes</h3>
+  <p class="mini">The changes reversed fields and options or prefixed selected outputs. Fidelity requires all eight exact transformations. Retention requires an original revealing check to survive in its slot.</p>
+  <table id="repair">
+    <caption>Single masked model attempt versus a deterministic edit script</caption>
+    <thead><tr><th scope="col">Change and suite</th><th scope="col">Editor</th><th scope="col">Faithful</th><th scope="col">Retained</th><th scope="col">Stale</th><th scope="col">Lost slots</th><th scope="col">Time</th></tr></thead>
+    <tbody>@@REPAIR@@</tbody>
+  </table>
+  <p class="note">Stale checks have wrong expectations. Lost slots include invalid and missing rows. The 540 jobs also covered other suites and calibration. Model time includes the local request. Code times sum warmed medians. These controlled changes cannot establish long-term costs.</p>
+</div>
+@@FOOT3@@
+</article>
+<article>
+@@HEAD@@
+<div>
+  <p class="over">04 &nbsp; / &nbsp; Interpretation and replication</p>
+  <h2>Keep the checks that work</h2>
+  <p class="lede">Both leads opposed automatic replacement. Test new suggestions alongside the existing suite and confirm they still catch the original fault after maintenance.</p>
+  <div class="list">
+    <div class="item"><span>01</span><p><strong>Try adding tests first.</strong> Appending 52 AI edit proposals kept the reservation check and caught 15 bugs. A conventional extension caught 14 with the same 196 total checks. Neither combination received separate review or maintenance jobs.</p></div>
+    <div class="item"><span>02</span><p><strong>Test how suggestions are chosen.</strong> A <a href="@@REPO@@/blob/main/docs/proposals.md">later diagnostic</a> took the first novel draft inputs. It caught 16 at the same budget. Drawing uniformly from those pools averaged 13.95. The authors were never asked to rank them. Keep deterministic checks and known migration rules in place.</p></div>
+    <div class="item"><span>03</span><p><strong>Measure people separately.</strong> The offline editing kit assigns six authors, three reviewers and six maintainers to six fresh projects. A 20% reduction in total minutes is only a screen. Practice alone produced an apparent 21.3% gain in simulation. Check errors, retained detections and higher-impact losses before expanding.</p></div>
+  </div>
+  <div class="box mini">
+    <h3>What was blind?</h3>
+    <p>Three curators selected public historical corrections. Independent readers specified the expected behavior. Claude Opus 5.6 and Codex Astra 6.3 received anonymous contracts in separate author sessions with no execution feedback. Nine primary projects were allocated to each before dispatch. A local Qwen3.8 27B model received shuffled downstream jobs without the grades or source labels.</p>
+    <p>The coordinator could see the materials. The contracts may contain clues and public projects may already be familiar to a model. All 18 enrolled and four superseded cases are retired. The separate contexts shared a coordinator. No independent organization replicated the study.</p>
+  </div>
+  <h3>Use the record</h3>
+  <p class="mini">The <a href="@@REPO@@/blob/main/docs/amendment-01.md">eligibility amendment</a> replaced three disputed examples and clarified one list before authoring. The original panel gave 14 versus 12. The strict, ten-case subset gave 7 versus 6. Neither check changes the decision. The empirical interval describes this selected panel and shared project owners limit independence.</p>
+  <p class="mini"><a href="@@REPO@@/blob/main/docs/protocol.md">Protocol</a> &nbsp;·&nbsp; <a href="@@REPO@@/blob/main/docs/methods.md">Methods</a> &nbsp;·&nbsp; <a href="@@REPO@@/blob/main/docs/downstream.md">Full timing tables</a> &nbsp;·&nbsp; <a href="@@REPO@@/tree/main/audit">Independent audit</a> &nbsp;·&nbsp; <a href="@@REPO@@/tree/main/kit">Human pilot</a> &nbsp;·&nbsp; <a href="@@REPO@@/blob/main/docs/reproduce.md">Run it yourself</a></p>
+  <p class="note">Evidence manifest SHA-256</p>
+  <code class="digest">@@ANCHOR@@</code>
+</div>
+@@FOOT4@@
+</article>
+</body>
+</html>

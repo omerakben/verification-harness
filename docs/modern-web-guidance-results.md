@@ -31,3 +31,20 @@ Three unthrottled, offline, fresh Chromium page contexts per size. The computer 
 | 390 × 844 | 24 [20,24] | 0 [0,0] | 40 [40,40] | 34.4 [33.3,38.3] | 0 |
 
 No cooldown or CPU isolation was used. These device-specific observations cannot establish typical performance, accessibility conformance or human usability.
+
+## Results reader · 16:28 UTC
+
+The results page is new relative to the baseline above. The viewer work spanned about 32 elapsed minutes alongside inference, audit and writing. Active editing time was not isolated. The final HTML is 123,052 bytes including 11,364 bytes of inline JavaScript, 31,490 bytes after local gzip compression. There are no external fonts, scripts or runtime services. Embedded source links require a connection only when followed.
+
+* [Offline browser checks](../tools/check_results.py) passed on all three engines at 320, 390, 720 and 1,440 CSS pixels, 900 pixels high. The tests exercise 16 policies, three subsets, all five workload groups, the lost-test example, narrow and wide layouts, reduced motion, empty filters, table keyboard scrolling, opening and closing dialogs and returning focus. At 390 pixels they compare all 288 primary rendered rows to the viewer's embedded data. [Publication tests](../tests/test_publication.py) rebuild the viewer and compare its highlights, groups and source references with the study. The UI check compares the displayed manifest digest to the repository file. There were no external requests or runtime exceptions in these sessions.
+* Initial axe checks found a mismatch between an accessible label and visible text on the budget controls. The visible name is now the control name, with a separate description. A separate visual inspection and WebKit keyboard check found row labels collapsing into a vertical stack on narrow tables. Minimum column width, wrapping and a sticky label keep words intact. We now assert widths and tab through each table, using Option-Tab in WebKit, and start each right-arrow check at a verified zero offset. Browser focus settings can differ.
+* axe-core 4.14.1 on Chromium found zero violations and zero incomplete items in 12 final states. At 1,440, 390 and 320 pixels we checked the initial view, the lost-test dialog, filtered drafts and workload tables. Visual inspection included the 320 and 390 pixel workload columns and the separate four-page print brief. Automated results do not establish accessibility conformance. No physical device, screen reader, real participant or field traffic was tested.
+
+### Local performance
+
+Three fresh offline Chromium contexts per viewport, unthrottled, after local inference completed. Interact with **Inspect the lost test**. Medians and ranges in milliseconds follow the same method as the participant page. There were no long tasks or external requests. The click is a local Event Timing observation. We have no field INP.
+
+| Viewport | LCP | CLS | Click | Two frames | Long tasks |
+|---|---:|---:|---:|---:|---:|
+| 1,440 × 960 | 36 [36,36] | 0 [0,0] | 48 [40,48] | 34.5 [32.4,38.0] | 0 |
+| 390 × 844 | 32 [32,32] | 0 [0,0] | 40 [40,48] | 37.7 [36.9,38.4] | 0 |

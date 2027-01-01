@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>What did eight tests catch? · Verification Harness</title>
+<style>
+@@CSS@@
+</style>
+</head>
+<body>
+<a class="skip" href="#title">Skip to results</a>
+<header>
+  <div class="wrap row">
+    <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> Verification Harness</div>
+    <nav aria-label="Results"><a href="#compare">Projects</a><a href="#operations">Review &amp; upkeep</a><a href="#evidence">Evidence</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Study 03 &nbsp;/&nbsp; Blind authoring &nbsp;·&nbsp; 01 Jan 2027</div>
+      <h1 id="title" tabindex="-1">What did eight <br>tests catch?</h1>
+      <p class="lede">AI edits caught four historical bugs the optimizer missed. One edit also removed the only test that caught a reserved room listed as open.</p>
+      <button class="cta" id="loss" type="button">Inspect the lost test <span aria-hidden="true">↗</span></button>
+    </div>
+    <section class="overview" aria-labelledby="primary">
+      <div class="row">
+        <h2 id="primary" class="eyebrow">Primary comparison</h2>
+        <span class="small">18 projects</span>
+      </div>
+      <div class="tally">
+        <div><span>AI edits</span><strong>14<span>/18</span></strong></div>
+        <div><span>Optimizer</span><strong>11<span>/18</span></strong></div>
+      </div>
+      <div class="paired">
+        <div class="strip" aria-hidden="true"><span class="both"></span><span class="a"></span><span class="b"></span><span class="neither"></span></div>
+        <ul class="legend">
+          <li><i class="both"></i>10 both</li><li><i class="a"></i>4 AI only</li><li><i class="b"></i>1 optimizer only</li><li><i class="neither"></i>3 neither</li>
+        </ul>
+      </div>
+      <p class="decision"><strong>Keep existing coverage.</strong> The net gain was three. The trial required four, no higher-impact loss and stronger statistical evidence.</p>
+      <p class="small">Gain of 16.7 percentage points · 95% paired interval −5.6 to +38.9 · <span class="nowrap">exact p = .375</span></p>
+    </section>
+  </div>
+  <noscript><p>Enable local JavaScript to explore the captured results, or read the <a href="https://github.com/omerakben/verification-harness/blob/main/docs/brief.md">research brief on GitHub</a>.</p></noscript>
+  <section id="compare" aria-labelledby="by-project">
+    <div class="row baseline"><div><p class="eyebrow">01 &nbsp; / &nbsp; Detection</p><h2 id="by-project">Which projects changed the outcome?</h2></div>
+      <button id="reset" type="button">Reset comparison</button>
+    </div>
+    <p>Each project has one previously fixed bug. The authors saw a fictional rule and its options. In the primary comparison, the AI and optimizer could each replace up to three of the same eight checks without running an implementation.</p>
+    <fieldset>
+      <legend>Compare suites</legend>
+      <div class="selectors">
+        <label>First suite<select id="left"></select></label>
+        <label>Second suite<select id="right"></select></label>
+        <label>Project group<select id="subset">
+          <option value="all">All projects</option><option value="high">Higher impact</option><option value="strict">Strict source audit</option>
+        </select></label>
+      </div>
+    </fieldset>
+    <p id="status" class="result" role="status" aria-atomic="true"></p>
+    <p class="small" id="caveat"></p>
+    <div class="row legend-row">
+      <ul class="legend" id="key"></ul>
+      <label class="filter"><input id="only" type="checkbox"> Show differences only</label>
+    </div>
+    <div id="tiles"></div>
+    <p class="small">Choose any project to compare the exact inputs, expected answers and outputs from both versions. The filters affect this section only.</p>
+    <details>
+      <summary>How were the suites built?</summary>
+      <p>Claude Opus 5.6 and Codex Astra 6.3 each tackled every project. The primary allocation assigned nine to each before collecting answers. The optimizer scored 277 candidates per project. It used a separately written rule for correct expectations. Neither equal compute nor equal engineering effort was measured.</p>
+      <p>The starter favors new parameter values, pairs and boundaries. Microsoft PICT built pairwise covers. The smaller PICT suite prioritizes eight rows. The draft authors could choose all eight rows without seeing a starter. Reversed edits changed the order of fields. Both supplements used batched prompts. The relation heuristic was written separately after scoring and uses the option lists alone.</p>
+      <p>Higher impact is a curator judgment about a fictional scenario. The strict group retains ten independently audited cases after excluding a revised word list. Historical issues, answers and retired materials are now public. Association with public examples or clues in the briefs remain possible.</p>
+    </details>
+  </section>
+  <section class="volume" aria-labelledby="budget">
+    <div><p class="eyebrow">02 &nbsp; / &nbsp; Test budget</p>
+      <h2 id="budget">What if more tests are cheap?</h2>
+      <p>At twelve checks per project, conventional coverage caught fifteen bugs. The drafts written from scratch reached eighteen at eight checks under the designated split. Each author separately found seventeen.</p>
+      <p>The full PICT covers also reached eighteen with 499 checks. All of these alternatives are descriptive. Select a bar to compare its tests with the primary AI edits above.</p>
+    </div>
+    <div>
+      <div class="row meta"><span>Checks per project</span><span>Bugs caught</span></div>
+      <div id="bars"></div>
+    </div>
+  </section>
+  <section id="operations" aria-labelledby="timing">
+    <p class="eyebrow">03 &nbsp; / &nbsp; Machine work</p>
+    <h2 id="timing">How much work followed authoring?</h2>
+    <p>The designated AI edits took 207.04 seconds of client time. The optimizer took 0.53 seconds after starter selection. Writing the reference rules was untimed. <strong>Human minutes are unknown.</strong></p>
+    <div class="choices">
+      <label>Show work on<select id="work"></select></label>
+      <p>Each method below processed the same 18 suites. Time is the sum across jobs. Rule times sum per-job medians over 101 warmed runs. Model times include the local request and generation.</p>
+    </div>
+    <p id="work-status" class="small" role="status" aria-atomic="true"></p>
+    <div id="tasks"></div>
+    <details>
+      <summary>What did the machine have to do?</summary>
+      <p>In 540 shuffled jobs, a local Qwen3.8 27B model reviewed, recomputed or migrated tests. Direct review flags wrong assertions. Recomputing predicts each result without seeing the assertion. Every authored assertion was correct, so a separate copy of each starter carried one planted error. A flag on a different row earns no credit for finding it.</p>
+      <p>For the schema change, reverse the fields and each option list. For the behavior change, prefix an expected string when the first original option index is zero. Each change starts from the original tests. A faithful suite preserves every slot under the new rule. Retention requires the original revealing check in its original slot with exactly the right transformation.</p>
+      <p>The reference checker and deterministic migration script have precise rules. These two controlled changes cannot predict long-term maintenance. The model ran once per job. No person participated.</p>
+    </details>
+  </section>
+  <section id="evidence" aria-labelledby="follow">
+    <p class="eyebrow">04 &nbsp; / &nbsp; Evidence</p>
+    <h2 id="follow">Follow a result back to its source</h2>
+    <p>This page contains the selected tests and scores. Everything runs locally. The links below open the public repository. A new blind trial needs fresh cases.</p>
+    <div class="links">
+      <a href="https://github.com/omerakben/verification-harness/blob/main/docs/brief.md">Research brief ↗</a>
+      <a href="https://github.com/omerakben/verification-harness/blob/main/docs/protocol.md">Original protocol ↗</a>
+      <a href="https://github.com/omerakben/verification-harness/tree/main/audit">Independent audit ↗</a>
+      <a href="https://github.com/omerakben/verification-harness/tree/main/study">Raw evidence ↗</a>
+      <a href="https://github.com/omerakben/verification-harness/tree/main/kit">Human trial kit ↗</a>
+    </div>
+    <p class="small">Evidence manifest · SHA-256 <code id="anchor"></code></p>
+  </section>
+</main>
+<footer><div class="wrap row"><strong>Verification Harness</strong><span>Open research &nbsp;/&nbsp; MIT</span><a href="#title">Back to top ↑</a></div></footer>
+<dialog id="detail" aria-labelledby="name" closedby="any">
+  <div class="row dialog-head">
+    <div><p class="eyebrow" id="case-id"></p><h2 id="name"></h2></div>
+    <form method="dialog"><button autofocus type="submit">Close</button></form>
+  </div>
+  <div class="body">
+    <h3 id="task"></h3>
+    <p id="rule"></p>
+    <p id="meaning" class="decision"></p>
+    <div id="lost-pair"></div>
+    <p id="witness"></p>
+    <div id="suites"></div>
+    <div class="links" id="sources"></div>
+  </div>
+</dialog>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+@@JS@@
+</script>
+</body>
+</html>
