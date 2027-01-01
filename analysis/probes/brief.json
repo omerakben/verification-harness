@@ -1,0 +1,185 @@
+{
+  "t01": {
+    "x": [
+      1,
+      1,
+      2
+    ],
+    "expect": "true",
+    "why": "The whole-number rule makes 01 and 1 equal even though text and decimal-fraction comparisons disagree.",
+    "recognition": "Possibly Python packaging specifiers, given the separate literal mode."
+  },
+  "t02": {
+    "x": [
+      2,
+      0,
+      0
+    ],
+    "expect": "reserved",
+    "why": "Repeating the club notice tests whether a second cancellation can clear the independent staff hold.",
+    "recognition": ""
+  },
+  "t03": {
+    "x": [
+      1,
+      1,
+      3
+    ],
+    "expect": "山PDF",
+    "why": "An uncased first character and a hyphenated acronym test whether heading conversion preserves the entire acronym.",
+    "recognition": "Resembles the npm camelcase options for Pascal case and preserving consecutive capitals."
+  },
+  "t04": {
+    "x": [
+      1,
+      4,
+      2
+    ],
+    "expect": "+P\nN+E+.\nW+S+E",
+    "why": "The second route is longer, so padding the first route before sizing the heading would add a cell.",
+    "recognition": ""
+  },
+  "t05": {
+    "x": [
+      0,
+      1,
+      1,
+      3
+    ],
+    "expect": "0007-04-09",
+    "why": "A single-digit year needs three leading zeros and exposes substitution of YY inside YYYY.",
+    "recognition": ""
+  },
+  "t06": {
+    "x": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "expect": "9",
+    "why": "The earliest count is the only single digit, so text comparison or resetting the minimum at closing loses it.",
+    "recognition": ""
+  },
+  "t07": {
+    "x": [
+      3,
+      5,
+      3
+    ],
+    "expect": "CBA",
+    "why": "All three stems match, forcing the final extensions to reverse the input order.",
+    "recognition": ""
+  },
+  "t08": {
+    "x": [
+      2,
+      4,
+      0
+    ],
+    "expect": "4",
+    "why": "The last label requires two evictions, and the withdrawal names a label already discarded.",
+    "recognition": "Possibly a size-limited cache such as npm lru-cache."
+  },
+  "t09": {
+    "x": [
+      1,
+      3,
+      1
+    ],
+    "expect": "++PLAY+",
+    "why": "Three spare cells at an odd width force the extra cell onto the left.",
+    "recognition": "The parity rule matches Python str.center."
+  },
+  "t10": {
+    "x": [
+      0,
+      1,
+      2
+    ],
+    "expect": "1.01 kB",
+    "why": "The exact tie at 1.005 can round down with binary floating point or ties-to-even.",
+    "recognition": "Possibly a decimal byte formatter such as npm pretty-bytes."
+  },
+  "t11": {
+    "x": [
+      1,
+      1,
+      3
+    ],
+    "expect": "1 DATABASE",
+    "why": "The final es of databases tempts a singularizer to drop the e, which must remain in the counted uppercase form.",
+    "recognition": "Resembles the npm pluralize counted form."
+  },
+  "t12": {
+    "x": [
+      1,
+      1,
+      1
+    ],
+    "expect": "archive_pdfs",
+    "why": "The plural suffix must stay attached to a fully lowercased acronym, with no third word.",
+    "recognition": "Possibly an acronym-aware word splitter such as decamelize."
+  },
+  "t13": {
+    "x": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "expect": "ochre,teal,plum",
+    "why": "A three-way match tests both duplicate preservation and the nonalphabetical order of teal and plum.",
+    "recognition": ""
+  },
+  "t14": {
+    "x": [
+      1,
+      0,
+      2
+    ],
+    "expect": "skip",
+    "why": "The release candidate has the required number but falls immediately below the plain minimum.",
+    "recognition": ""
+  },
+  "t15": {
+    "x": [
+      1,
+      5,
+      1
+    ],
+    "expect": "2.5.8-coral100",
+    "why": "Incrementing 99 to 100 increases the number but moves the stamp earlier in text order.",
+    "recognition": "Likely a semantic-version prerelease incrementer. I cannot identify the package."
+  },
+  "t16": {
+    "x": [
+      3,
+      4,
+      3
+    ],
+    "expect": "1 MiB",
+    "why": "The half-KiB rounding step lands exactly on the MiB boundary, exposing premature unit selection.",
+    "recognition": ""
+  },
+  "t17": {
+    "x": [
+      0,
+      0,
+      1
+    ],
+    "expect": "KABCDEFGHIJ",
+    "why": "Two zero lengths leave every original card intact but still require a front insertion.",
+    "recognition": "Resembles JavaScript Array.splice semantics."
+  },
+  "t18": {
+    "x": [
+      3,
+      2,
+      3
+    ],
+    "expect": "1",
+    "why": "The scaled decimal lands exactly on a threshold above both fixed readings, isolating parsing and equality.",
+    "recognition": ""
+  }
+}

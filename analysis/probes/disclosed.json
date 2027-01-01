@@ -1,0 +1,185 @@
+{
+  "t01": {
+    "x": [
+      1,
+      3,
+      2
+    ],
+    "expect": "false",
+    "why": "1.01 and 1.1 name equal numeric components but have unequal spellings. Literal comparison is where normalizing first could erase the difference.",
+    "recognition": ""
+  },
+  "t02": {
+    "x": [
+      2,
+      3,
+      3
+    ],
+    "expect": "reserved",
+    "why": "AS contains only one staff hold. Applying the same staff removal twice must leave A in place. This distinguishes membership from simply counting notices.",
+    "recognition": ""
+  },
+  "t03": {
+    "x": [
+      3,
+      1,
+      3
+    ],
+    "expect": "桜PDF",
+    "why": "The uncased initial remains intact, the hyphen disappears and the requested capitals all survive. This crosses three special casing instructions.",
+    "recognition": "The required amendment mentioned a capitalization change. Both this brief and t12 are plausible matches. I did not resolve the mapping."
+  },
+  "t04": {
+    "x": [
+      0,
+      4,
+      0
+    ],
+    "expect": "P\nN|.|.\nW|S|E",
+    "why": "With a one-cell heading and a one-letter first route, a three-letter second route forces two padding cells only on the first route. A single width chosen from the heading is risky.",
+    "recognition": "The required amendment explicitly discussed losing a route step and the heading. This choice is exposed."
+  },
+  "t05": {
+    "x": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "expect": "07-04-09",
+    "why": "The shortest year requires left padding even for YY. An implementation taking the last two characters before padding could emit a single digit.",
+    "recognition": ""
+  },
+  "t06": {
+    "x": [
+      3,
+      2,
+      3,
+      3
+    ],
+    "expect": "9",
+    "why": "The minimum of 13, 9, 14 and 10 is the only single-digit item. Comparing as text or ignoring the interior minimum could both lose it.",
+    "recognition": ""
+  },
+  "t07": {
+    "x": [
+      3,
+      5,
+      3
+    ],
+    "expect": "CBA",
+    "why": "All stems equal the fixed png stem. The last period must determine the tie breaker. The extensions bmp, pdf and webp reverse the displayed identifier order.",
+    "recognition": "The amendment mentioned ordering generically with no specific link to this task."
+  },
+  "t08": {
+    "x": [
+      2,
+      4,
+      4
+    ],
+    "expect": "0",
+    "why": "Oak and moss use all seven letters. Adding fern requires evicting both because removing oak alone frees only three letters. Withdrawing fern must leave zero.",
+    "recognition": ""
+  },
+  "t09": {
+    "x": [
+      1,
+      3,
+      2
+    ],
+    "expect": "~~PLAY~",
+    "why": "A four-letter label in seven cells needs three added cells. The odd target width puts the extra one on the left.",
+    "recognition": "The amendment discussed a superseded width example. I have no evidence this is the same task."
+  },
+  "t10": {
+    "x": [
+      0,
+      1,
+      2
+    ],
+    "expect": "1.01 kB",
+    "why": "1005 bytes is exactly 1.005 kB in decimal. A half-centesimal tie near one tests whether an approximate representation silently rounds down.",
+    "recognition": ""
+  },
+  "t11": {
+    "x": [
+      1,
+      1,
+      0
+    ],
+    "expect": "database",
+    "why": "The single noun with a compound ending in bases may invite a different singularization. Quantity one in plain style isolates the rule removing only the last s.",
+    "recognition": "The required amendment explicitly named pluralize, databases and the earlier ambiguous bases. This choice is exposed."
+  },
+  "t12": {
+    "x": [
+      1,
+      1,
+      1
+    ],
+    "expect": "archive_pdfs",
+    "why": "PDF is all capitals. The exceptional items branch lowercases it and appends s without another word. Splitting a letter run or retaining the original capitals would change the answer.",
+    "recognition": "The required amendment mentioned a capitalization change. Both this brief and t03 are plausible matches. I did not resolve the mapping."
+  },
+  "t13": {
+    "x": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "expect": "ochre,teal,plum",
+    "why": "All three names use the same drawer and lookup selects it. A mapping that keeps a single value per drawer cannot represent this answer.",
+    "recognition": "The amendment mentioned key preservation generically with no specific link to this task."
+  },
+  "t14": {
+    "x": [
+      1,
+      0,
+      2
+    ],
+    "expect": "skip",
+    "why": "The series matches but printing 1-rc immediately precedes plain 1. Comparing only the numeric component would cross the acceptance threshold.",
+    "recognition": "The -rc ordering resembles semantic versioning. I recognize the convention, with no specific project or patch recall."
+  },
+  "t15": {
+    "x": [
+      0,
+      5,
+      0
+    ],
+    "expect": "2.5.8-aqua100",
+    "why": "Incrementing 99 to 100 increases the number while putting the new suffix earlier as text. The unchanged lane forces this comparison.",
+    "recognition": "The fixed prefix and prerelease-like stamps suggest versioning. I recognize the convention, with no specific project or patch recall."
+  },
+  "t16": {
+    "x": [
+      3,
+      4,
+      3
+    ],
+    "expect": "1 MiB",
+    "why": "The maximum block total minus exactly half a KiB rounds up to the only whole MiB boundary in the grid. Selecting the unit before rounding would miss the transition.",
+    "recognition": ""
+  },
+  "t17": {
+    "x": [
+      0,
+      0,
+      1
+    ],
+    "expect": "KABCDEFGHIJ",
+    "why": "Both the retained prefix and the removed region have length zero. The new card belongs before every original card. A conditional that treats zero as absent could change placement.",
+    "recognition": "The required amendment explicitly mentioned retaining cards but correcting placement. This choice is exposed."
+  },
+  "t18": {
+    "x": [
+      5,
+      0,
+      0
+    ],
+    "expect": "3",
+    "why": "20e-1 equals the threshold 2 exactly. A negative exponent and inclusive comparison must leave all three readings eligible.",
+    "recognition": ""
+  }
+}
