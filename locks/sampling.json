@@ -1,0 +1,47 @@
+{
+  "case_order": {
+    "A01": "t07",
+    "A02": "t04",
+    "A03": "t15",
+    "A04": "t09",
+    "A05": "t18",
+    "A06": "t01",
+    "B01": "t08",
+    "B02": "t03",
+    "B03": "t17",
+    "B04": "t11",
+    "B05": "t12",
+    "B06": "t02",
+    "C01": "t14",
+    "C02": "t06",
+    "C03": "t10",
+    "C04": "t05",
+    "C05": "t13",
+    "C06": "t16"
+  },
+  "pool_sha256": {
+    "A": "74e40c0260cc4e4c0a34a202616107f9de2382ce14b4699baa1bae5f1706526c",
+    "B": "06a7db2d43702bb7e3ac0046d8d1ebfc042dbb69df2c84cb24a24a5610fbfbb7",
+    "C": "4f35a9f58c18cc37eaf48f91c5a5fb8d25698a57018f2bb1b6509ac72635b757"
+  },
+  "primary": {
+    "t01": "claude",
+    "t02": "codex",
+    "t03": "claude",
+    "t04": "claude",
+    "t05": "codex",
+    "t06": "codex",
+    "t07": "codex",
+    "t08": "codex",
+    "t09": "codex",
+    "t10": "claude",
+    "t11": "claude",
+    "t12": "codex",
+    "t13": "claude",
+    "t14": "codex",
+    "t15": "claude",
+    "t16": "claude",
+    "t17": "claude",
+    "t18": "codex"
+  }
+}
